@@ -1,10 +1,5 @@
 # Digital Forensic Investigation of Jigsaw Ransomware
 
-Name: Aaryan Khairnar  
-Enrollment No: 022300300002004048  
-Course: B.Tech M.Tech Computer Science Cyber Security (Semester 7)  
-Subject: Digital Forensics  
-
 Topic: A comprehensive writeup and report on Jigsaw Ransomware Forensic Investigation  
 
 ## Introduction to Jigsaw Ransomware
