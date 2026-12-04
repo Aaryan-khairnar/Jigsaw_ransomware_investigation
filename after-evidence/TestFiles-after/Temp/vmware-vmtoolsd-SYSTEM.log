@@ -1,0 +1,27 @@
+[2026-12-01T12:04:51.324Z] [ message] [vmtoolslib] [3300] VMware Tools Version: 13.1.0.0.25218885
+[2026-12-01T12:04:51.328Z] [ message] [vmtoolslib] [3300] Guest OS details: architecture='X86' bitness='64' buildNumber='26300' distroName='Windows' distroVersion='10.0' familyName='Windows' kernelVersion='26300.9457' prettyName='Windows 11 Pro, 64-bit (Build 26300.9457)'
+[2026-12-01T12:04:51.323Z] [ message] [vmtoolslib] [3300] Log caching is enabled with maxCacheEntries=4096.
+[2026-12-01T12:11:28.381Z] [ message] [vmtoolslib] [3964] VMware Tools Version: 13.1.0.0.25218885
+[2026-12-01T12:11:28.384Z] [ message] [vmtoolslib] [3964] Guest OS details: architecture='X86' bitness='64' buildNumber='26300' distroName='Windows' distroVersion='10.0' familyName='Windows' kernelVersion='26300.9974' prettyName='Windows 11 Pro, 64-bit (Build 26300.9974)'
+[2026-12-01T12:11:28.381Z] [ message] [vmtoolslib] [3964] Log caching is enabled with maxCacheEntries=4096.
+[2026-12-01T12:12:16.950Z] [ message] [vmtoolslib] [3256] VMware Tools Version: 13.1.0.0.25218885
+[2026-12-01T12:12:16.956Z] [ message] [vmtoolslib] [3256] Guest OS details: architecture='X86' bitness='64' buildNumber='26300' distroName='Windows' distroVersion='10.0' familyName='Windows' kernelVersion='26300.9974' prettyName='Windows 11 Pro, 64-bit (Build 26300.9974)'
+[2026-12-01T12:12:16.948Z] [ message] [vmtoolslib] [3256] Log caching is enabled with maxCacheEntries=4096.
+[2026-12-01T12:12:59.315Z] [ message] [vmtoolslib] [3216] VMware Tools Version: 13.1.0.0.25218885
+[2026-12-01T12:12:59.317Z] [ message] [vmtoolslib] [3216] Guest OS details: architecture='X86' bitness='64' buildNumber='26300' distroName='Windows' distroVersion='10.0' familyName='Windows' kernelVersion='26300.9974' prettyName='Windows 11 Pro, 64-bit (Build 26300.9974)'
+[2026-12-01T12:12:59.315Z] [ message] [vmtoolslib] [3216] Log caching is enabled with maxCacheEntries=4096.
+[2026-12-01T18:29:12.379Z] [ message] [vmtoolslib] [3156] VMware Tools Version: 13.1.0.0.25218885
+[2026-12-01T18:29:12.381Z] [ message] [vmtoolslib] [3156] Guest OS details: architecture='X86' bitness='64' buildNumber='26300' distroName='Windows' distroVersion='10.0' familyName='Windows' kernelVersion='26300.9974' prettyName='Windows 11 Pro, 64-bit (Build 26300.9974)'
+[2026-12-01T18:29:12.379Z] [ message] [vmtoolslib] [3156] Log caching is enabled with maxCacheEntries=4096.
+[2026-12-04T07:08:04.678Z] [ message] [vmtoolslib] [3136] VMware Tools Version: 13.1.0.0.25218885
+[2026-12-04T07:08:04.680Z] [ message] [vmtoolslib] [3136] Guest OS details: architecture='X86' bitness='64' buildNumber='26300' distroName='Windows' distroVersion='10.0' familyName='Windows' kernelVersion='26300.9974' prettyName='Windows 11 Pro, 64-bit (Build 26300.9974)'
+[2026-12-04T07:08:04.678Z] [ message] [vmtoolslib] [3136] Log caching is enabled with maxCacheEntries=4096.
+[2026-12-04T07:47:58.260Z] [ message] [vmtoolslib] [3484] VMware Tools Version: 13.1.0.0.25218885
+[2026-12-04T07:47:58.260Z] [ message] [vmtoolslib] [3484] Guest OS details: architecture='X86' bitness='64' buildNumber='26300' distroName='Windows' distroVersion='10.0' familyName='Windows' kernelVersion='26300.9974' prettyName='Windows 11 Pro, 64-bit (Build 26300.9974)'
+[2026-12-04T07:47:58.260Z] [ message] [vmtoolslib] [3484] Log caching is enabled with maxCacheEntries=4096.
+[2026-12-04T10:22:00.856Z] [ message] [vmtoolslib] [3408] VMware Tools Version: 13.1.0.0.25218885
+[2026-12-04T10:22:00.858Z] [ message] [vmtoolslib] [3408] Guest OS details: architecture='X86' bitness='64' buildNumber='26300' distroName='Windows' distroVersion='10.0' familyName='Windows' kernelVersion='26300.9974' prettyName='Windows 11 Pro, 64-bit (Build 26300.9974)'
+[2026-12-04T10:22:00.856Z] [ message] [vmtoolslib] [3408] Log caching is enabled with maxCacheEntries=4096.
+[2026-12-04T10:25:26.168Z] [ message] [vmtoolslib] [3472] VMware Tools Version: 13.1.0.0.25218885
+[2026-12-04T10:25:26.174Z] [ message] [vmtoolslib] [3472] Guest OS details: architecture='X86' bitness='64' buildNumber='26300' distroName='Windows' distroVersion='10.0' familyName='Windows' kernelVersion='26300.9974' prettyName='Windows 11 Pro, 64-bit (Build 26300.9974)'
+[2026-12-04T10:25:26.166Z] [ message] [vmtoolslib] [3472] Log caching is enabled with maxCacheEntries=4096.

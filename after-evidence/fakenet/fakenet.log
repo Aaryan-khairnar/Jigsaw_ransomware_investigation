@@ -1,0 +1,1729 @@
+12/04/26 04:02:23 PM [           FakeNet] Loaded configuration file: C:\Windows\Jigsaw\fakenet3.5\configs\default.ini
+12/04/26 04:02:23 PM [          Diverter] Capturing traffic to packets_20261204_160223.pcap
+12/04/26 04:02:23 PM [          Diverter] WARNING: No gateways configured!
+12/04/26 04:02:23 PM [          Diverter]          Setting gateway 172.16.19.1 on interface Ethernet0
+12/04/26 04:02:23 PM [          Diverter] WARNING: No DNS servers configured!
+12/04/26 04:02:23 PM [          Diverter]          Setting DNS 172.16.19.137 on interface Ethernet0
+12/04/26 04:02:23 PM [          Diverter] Failed calling GetBestInterface
+12/04/26 04:02:24 PM [        DNS Server] Hiding logs from blacklisted processes
+12/04/26 04:02:24 PM [               FTP] concurrency model: multi-thread
+12/04/26 04:02:24 PM [               FTP] masquerade (NAT) address: None
+12/04/26 04:02:24 PM [               FTP] passive ports: 60000->60010
+12/04/26 04:02:24 PM [          Diverter] Set DNS server 172.16.19.137 on the adapter: Ethernet0
+12/04/26 04:02:24 PM [          Diverter] OpenService failed for Dnscache
+12/04/26 04:02:26 PM [          Diverter] svchost.exe (9116) requested UDP 239.255.255.250:1900
+12/04/26 04:02:26 PM [          Diverter] svchost.exe (1244) requested UDP 224.0.0.252:5355
+12/04/26 04:02:26 PM [          Diverter] System (4) requested UDP 172.16.19.255:137
+12/04/26 04:02:27 PM [          Diverter] svchost.exe (1244) requested UDP 224.0.0.252:5355
+12/04/26 04:02:27 PM [          Diverter] svchost.exe (1244) requested UDP 172.16.19.137:53
+12/04/26 04:02:27 PM [        DNS Server] Received A request for domain 'self.events.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:02:27 PM [          Diverter] OneDrive.exe (6548) requested TCP 192.0.2.123:443
+12/04/26 04:02:27 PM [          Diverter] System (4) requested UDP 172.16.19.255:137
+12/04/26 04:02:27 PM [   HTTPListener443]   POST /OneCollector/1.0/ HTTP/1.1
+12/04/26 04:02:27 PM [   HTTPListener443]   Accept: */*
+12/04/26 04:02:27 PM [   HTTPListener443]   APIKey: 4bb4d6f7cafc4e9292f972dca2dcde42-bd019ee8-e59c-4b0f-a02c-84e72157a3ef-7485
+12/04/26 04:02:27 PM [   HTTPListener443]   Client-Id: NO_AUTH
+12/04/26 04:02:27 PM [   HTTPListener443]   Content-Encoding: deflate
+12/04/26 04:02:27 PM [   HTTPListener443]   Content-Type: application/bond-compact-binary
+12/04/26 04:02:27 PM [   HTTPListener443]   Expect: 100-continue
+12/04/26 04:02:27 PM [   HTTPListener443]   SDK-Version: EVT-Windows-C++-No-3.4.276.7
+12/04/26 04:02:27 PM [   HTTPListener443]   Upload-Time: 1796380347481
+12/04/26 04:02:27 PM [   HTTPListener443]   Host: self.events.data.microsoft.com
+12/04/26 04:02:27 PM [   HTTPListener443]   Content-Length: 456
+12/04/26 04:02:27 PM [   HTTPListener443]   Connection: Keep-Alive
+12/04/26 04:02:27 PM [   HTTPListener443]   Cache-Control: no-cache
+12/04/26 04:02:27 PM [   HTTPListener443]   
+12/04/26 04:02:27 PM [   HTTPListener443]   
+12/04/26 04:02:27 PM [   HTTPListener443] b'  m\x91\xcf\x8a\xd3P\x14\xc6o\xb4\xd668\x8a\x0bG\x05\xc1*\xa30\xb4\xf7z\xff\xdf\xa6\xb8\xe9\xe4&P\xf0\x0f\xa23\xb3,ir3\x84N\x936\x89S|\x84\xbe\x84\xeb\xe9\xa3\x94<\x84+\xf7>\x80\x88\x17\x1cu\xa1\x8b\xb38\xdf\x8f\xc3\xf9\xcew\x0e\xaf3\x84\']sQO\xab:\xaa\xab\xd5\xe5\xb7\x1f_?\x7f\xbf\xfcrw\xfb\xb4\x18\xf1\xd9\x8c\'2Uq\x94\xc6\xdcx\xd4\xa3\xa9\xa7h\x12G\xb6\x12\xc3is\xcfu\xb2[\'\xaf\xd7Qi\x06\xbdI\x1e\xa3\x8d\xfb\xab\xa3x@@\xb3\xef:\xa0\xb9\xef:\x93\xe7\xf1Hb"\x05\xe1)$\x9eL \xa7B\xc0Y\x1c\x13h\x18Ny\x9a0<\xc4\xde\xf6\xcei\x96\'\xc5\xbaB\xdaT\xf3\xbaX\x82\xe6\x81\xebl~\xab\xbd+u; \x18aD%\xc1\x18\x11\x14-\x12\xc9\xd3\xd2\xa033-\xcd\xb9\x89*\x83(\xc7\x8c\x11H8\x13\xa0y\xe8:\xdb\xce\xdb\xdc\xe82\xbb0\xbb\xf6\x1e\x95\x88\x12\x8a\x08\xa6\x1e\x92\xbb\xce\x1f\x04\x9a\xc7\xd6k\xf78_\x98\xda\x94&\xc9n\x1e\xe7\xf3\xbcX\xe7\xa0\xe9\xb9\xce\xe1\xa3\xe0\xe4\x03\xbc\xb2\x02\xfd~\x1f\xbe) C\x1cQ%\x91\x9a\x1c\x04\x81'
+12/04/26 04:02:27 PM [   HTTPListener443] b'  )\xd5\x18\x8a#\xac \xc7\xd8\x87c-\x05\xc4By\x84\x04\x9a)O\xaf\xaem\x0e\xa4\x7f\xe4\xe3P\x04p(\xf5\x18r\xad4\x1c\x8eC\x0e\xfd0\xd4,\xe0D\x85\xc2\x07\xcd\x13\x9bl\xbb\x8f\xc5\x88a\xd0<\xb39\xee^\xfe\xfdR\x13\xba\x0e\xec\xba\xed\x96\xbdz\x95\xb5\xc8\x10c\xd0\x9a[g\xd9\r\xcb\xcb\x1at\x8a4\x9d\xd6\x9f\x96&\xbb\xfd\xfe\xdd\xab\xac6/\xb4I\xa3\x8f\xe75\xe8V\xa6\xaa\xa6u\xb60\xd9\x1eQ\x9e\xb4\xae<\xae\x14\x11\x96\xe4\xd1\xf2_\xc2\x94%v\xe9\x7fg\x00\xf8\t'
+12/04/26 04:02:27 PM [   HTTPListener443] Storing HTTP POST headers and data to http_20261204_160227.txt.
+12/04/26 04:02:28 PM [          Diverter] svchost.exe (1244) requested UDP 172.16.19.137:53
+12/04/26 04:02:28 PM [          Diverter] System (4) requested UDP 172.16.19.255:137
+12/04/26 04:02:28 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:02:28 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:02:28 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:02:28 PM [    HTTPListener80]   Cache-Control: no-cache
+12/04/26 04:02:28 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:02:28 PM [    HTTPListener80]   Pragma: no-cache
+12/04/26 04:02:28 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:02:28 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:02:28 PM [    HTTPListener80]   
+12/04/26 04:02:28 PM [    HTTPListener80]   
+12/04/26 04:02:28 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:02:28 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:02:28 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:02:28 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:02:28 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:02:28 PM [    HTTPListener80]   
+12/04/26 04:02:28 PM [    HTTPListener80]   
+12/04/26 04:02:29 PM [          Diverter] svchost.exe (1244) requested UDP 172.16.19.137:53
+12/04/26 04:02:29 PM [        DNS Server] Received A request for domain 'licensing.mp.microsoft.com' from svchost.exe (1244)
+12/04/26 04:02:29 PM [          Diverter] svchost.exe (8048) requested TCP 192.0.2.123:443
+12/04/26 04:02:29 PM [          Diverter] System (4) requested UDP 172.16.19.255:137
+12/04/26 04:02:29 PM [   HTTPListener443]   POST /v7.0/licenses/content HTTP/1.1
+12/04/26 04:02:29 PM [   HTTPListener443]   Connection: Keep-Alive
+12/04/26 04:02:29 PM [   HTTPListener443]   Content-Type: application/json; charset=utf-8
+12/04/26 04:02:29 PM [   HTTPListener443]   Authorization: t=EwCIBV8iAQAUlkCPbRUadyf4a1Vf6G8gjT/znr8AAcTDEE+lsTMW2QQn+LtuJoeyuUXtWma5DL6Rgrjvgy0nlANtqB0cb02gfZ53X0gGmg3D2qhJGGEv8rIk/ETZnq0ah0ajjd7dHgPhMv6TCUxS3TATuVvh0VQa4TNG7YhGx6dQ+YtkttgFuV7oMctoJEHZW742+rCoOnb9WB0uc7u0+/Uehimhg0FrdiYnILGZ42YjpjeaY0igVgiIT54cgv0ItQubSsFB7U3WNNJono0oZqPwrpmGXeZJt8j5Mfl72l6+n0/rK00J62QMWG17H8TvkBbH4nJMNX6KBaBWgdfnEr332j2POA6V4DdCNYOysQs2Oqw68NO+wF8Lae/4AQQQZgAAEL6Dlq7fpMeUW6Ye0b/w7BtQBBhgVf8mIDBN58WkZ1wkg9oChZg6hZZWhb7ssCP5pwDkJ9xghr5Yt+F0/ALfCxTtvpKd+TBbnhPKviORpENu9/lHU0/lU0/xSph7ou0mnZSzWStDmQoCZ7/QxuDsTZ/MI3j6cbUATlaXI7HL1iyBTZFy6Wxsb1oikRI/2hodMDprYJmJUATY8THvQW0Z1HTKefC6WbiRdx7xQXlJNvMFrocoB4dTEskmaO91HGuUeVpNEuPFsVY2mZYuKg4tWSiME/FoLUxxWDzxV/lCcsz2HKgIuPRV077vlRMLdxbyJIHfvUDrJ+6k7uYiMLuX6DHwIeXYahXigOHnMn/s3FGGOxVEMGsvjd/+kyyMVseHq36Yzf+XlHF/Zz26G4LoON59EYmdRu+RrgP1dxGfBG8RzrsD3GjgghTyNVMdK6yGf2NruDRIAyvXG+XJALkArBhYE9Zm2YNan7zEI3thAMCdJ3rBS1WpIkdmgxLqS/MoOABnVVoksNvQg1v9wLP+RUJNRfRysrdHksQN+hqNf1kQx4RNjyxwfmv9mW6RYYGGIsoDIsgXDM0uTP1KErS/9ErFIdYJ9DeCs6zSub2OTmdHz2QUnyzgta/QxXIh81nMyrnGicSb8eK369L/ZUEQbkWS52vYsXsIDL5VN8ZTUrpOOFX+CVU1VvvBOrloFbcODcjoxH+eej3SF251WUmq3sy/7MmWNSdYHrjkr61G4XCkvwT4PokpWWXM9bcnVFYjedq54knrhyZJycRBy0u299g7agU5vpC2NVzztvA5+rWGVocRSLRrQO1oKNAHM1PduETtzFq+G/E3t8DtVIN//IGf/IKxgPdVdwHiEaJIkCB1NFlwaAcapDPHJKjVeemLJ7OLee3uwejazm6xklUmSoeOEOESONBXsw4soFdXk3ju/N9u6PK/YiS/MmsHF9fg+pEsVMPv2HKL/VwSXf+vBhyvNSlVuCF03E0ijg1Yi8hkrR7j8QLCoT9LtvgCvYzmtJvTwxkH+mQZhnpqwfDNLQZWEBK68RPFtImcRYGYC4UZfUFFghOBNmQbvFcUw+M5J5sMUd/EJOHWvhdJ6Isk6IZakvHQ8QXj+2HrBMFB5ViZZg4IDq9DdKneRZx8lV7nPP2Jrk2auI4hf/LrPEXfw7Q4IjcDDjfU2C4WV82c20ibA4vHA6AhaTAb7zL983Px0EAl0iK8Ob/7luMMSyHXGcS33z+fW3uYQQf+ZipA7f5k31A0mYUv7pgK4ViujsNyeyPNDD/hU5iWXPBZHf/QjOeI5dpj6/GuUCakfxS4pPDM2ObeuX87NksfpeeCvdtX567z6euI8xxKbw25CnbG/I3bpOuJ/IWA3qGlKZDDsdyTn4cjhAU7RRaOVpf4fQXvfKJvktVSAPbIMJRfAPJ6jjMlFiqCwEdsqdiOUVOhMYX82XfzjrOeAGV6c4N/L3TDqY5m48aSDFWvD4Y0i8UIcd1ZAHcE&p=
+12/04/26 04:02:29 PM [   HTTPListener443]   From: WindowsLicenseManager
+12/04/26 04:02:29 PM [   HTTPListener443]   User-Agent: WindowsLicenseManager/26100.1.amd64fre.ge_release.240331-1435-9974
+12/04/26 04:02:29 PM [   HTTPListener443]   MS-CV: crhe3hiiVUO0kFrM.4
+12/04/26 04:02:29 PM [   HTTPListener443]   Content-Length: 761
+12/04/26 04:02:29 PM [   HTTPListener443]   Host: licensing.mp.microsoft.com
+12/04/26 04:02:29 PM [   HTTPListener443]   
+12/04/26 04:02:29 PM [   HTTPListener443]   
+12/04/26 04:02:29 PM [   HTTPListener443] b'  {"clientChallenge":"PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiID8+PENsaWVudENoYWxsZW5nZSB4bWxuczp4c2k9Imh0dHA6Ly93d3cudzMub3JnLzIwMDEvWE1MU2NoZW1hLWluc3RhbmNlIiB4bWxuczp4c2Q9Imh0dHA6Ly93d3cudzMub3JnLzIwMDEvWE1MU2NoZW1hIiB4bWxucz0iaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS9vbmVzdG9yZS9zZWN1cml0eS9ta21zL0xpY1JlcS92MSIgVmVyc2lvbj0iMiI+PExpY2Vuc2VQcm90b2NvbFZlcnNpb24+NTwvTGljZW5zZVByb3RvY29sVmVyc2lvbj48U2lnbmluZ0tleVZlcnNpb24+MTwvU2lnbmluZ0tleVZlcnNpb24+PENsaWVudFZlcnNpb24+MjwvQ2xpZW50VmVyc2lvbj48L0NsaWVudENoYWxsZW5nZT4=","concurrencyMode":"Rude","contentId":"2907b935-0ea5-dca1-85a7-75597491a18b","deviceContext":{"hardwareManufacturer":"Public","hardwareType":"Public","mobileOperator":"Public"},"licenseVersion":4,"market":"IN","needKey":true,"users":{}}'
+12/04/26 04:02:29 PM [   HTTPListener443] Storing HTTP POST headers and data to http_20261204_160229.txt.
+12/04/26 04:02:29 PM [        DNS Server] Received A request for domain 'licensing.mp.microsoft.com' from svchost.exe (1244)
+12/04/26 04:02:29 PM [          Diverter] svchost.exe (8048) requested TCP 192.0.2.123:443
+12/04/26 04:02:29 PM [   HTTPListener443]   POST /v7.0/licenses/content HTTP/1.1
+12/04/26 04:02:29 PM [   HTTPListener443]   Connection: Keep-Alive
+12/04/26 04:02:29 PM [   HTTPListener443]   Content-Type: application/json; charset=utf-8
+12/04/26 04:02:29 PM [   HTTPListener443]   Authorization: t=EwCIBV8iAQAUlkCPbRUadyf4a1Vf6G8gjT/znr8AAcTDEE+lsTMW2QQn+LtuJoeyuUXtWma5DL6Rgrjvgy0nlANtqB0cb02gfZ53X0gGmg3D2qhJGGEv8rIk/ETZnq0ah0ajjd7dHgPhMv6TCUxS3TATuVvh0VQa4TNG7YhGx6dQ+YtkttgFuV7oMctoJEHZW742+rCoOnb9WB0uc7u0+/Uehimhg0FrdiYnILGZ42YjpjeaY0igVgiIT54cgv0ItQubSsFB7U3WNNJono0oZqPwrpmGXeZJt8j5Mfl72l6+n0/rK00J62QMWG17H8TvkBbH4nJMNX6KBaBWgdfnEr332j2POA6V4DdCNYOysQs2Oqw68NO+wF8Lae/4AQQQZgAAEL6Dlq7fpMeUW6Ye0b/w7BtQBBhgVf8mIDBN58WkZ1wkg9oChZg6hZZWhb7ssCP5pwDkJ9xghr5Yt+F0/ALfCxTtvpKd+TBbnhPKviORpENu9/lHU0/lU0/xSph7ou0mnZSzWStDmQoCZ7/QxuDsTZ/MI3j6cbUATlaXI7HL1iyBTZFy6Wxsb1oikRI/2hodMDprYJmJUATY8THvQW0Z1HTKefC6WbiRdx7xQXlJNvMFrocoB4dTEskmaO91HGuUeVpNEuPFsVY2mZYuKg4tWSiME/FoLUxxWDzxV/lCcsz2HKgIuPRV077vlRMLdxbyJIHfvUDrJ+6k7uYiMLuX6DHwIeXYahXigOHnMn/s3FGGOxVEMGsvjd/+kyyMVseHq36Yzf+XlHF/Zz26G4LoON59EYmdRu+RrgP1dxGfBG8RzrsD3GjgghTyNVMdK6yGf2NruDRIAyvXG+XJALkArBhYE9Zm2YNan7zEI3thAMCdJ3rBS1WpIkdmgxLqS/MoOABnVVoksNvQg1v9wLP+RUJNRfRysrdHksQN+hqNf1kQx4RNjyxwfmv9mW6RYYGGIsoDIsgXDM0uTP1KErS/9ErFIdYJ9DeCs6zSub2OTmdHz2QUnyzgta/QxXIh81nMyrnGicSb8eK369L/ZUEQbkWS52vYsXsIDL5VN8ZTUrpOOFX+CVU1VvvBOrloFbcODcjoxH+eej3SF251WUmq3sy/7MmWNSdYHrjkr61G4XCkvwT4PokpWWXM9bcnVFYjedq54knrhyZJycRBy0u299g7agU5vpC2NVzztvA5+rWGVocRSLRrQO1oKNAHM1PduETtzFq+G/E3t8DtVIN//IGf/IKxgPdVdwHiEaJIkCB1NFlwaAcapDPHJKjVeemLJ7OLee3uwejazm6xklUmSoeOEOESONBXsw4soFdXk3ju/N9u6PK/YiS/MmsHF9fg+pEsVMPv2HKL/VwSXf+vBhyvNSlVuCF03E0ijg1Yi8hkrR7j8QLCoT9LtvgCvYzmtJvTwxkH+mQZhnpqwfDNLQZWEBK68RPFtImcRYGYC4UZfUFFghOBNmQbvFcUw+M5J5sMUd/EJOHWvhdJ6Isk6IZakvHQ8QXj+2HrBMFB5ViZZg4IDq9DdKneRZx8lV7nPP2Jrk2auI4hf/LrPEXfw7Q4IjcDDjfU2C4WV82c20ibA4vHA6AhaTAb7zL983Px0EAl0iK8Ob/7luMMSyHXGcS33z+fW3uYQQf+ZipA7f5k31A0mYUv7pgK4ViujsNyeyPNDD/hU5iWXPBZHf/QjOeI5dpj6/GuUCakfxS4pPDM2ObeuX87NksfpeeCvdtX567z6euI8xxKbw25CnbG/I3bpOuJ/IWA3qGlKZDDsdyTn4cjhAU7RRaOVpf4fQXvfKJvktVSAPbIMJRfAPJ6jjMlFiqCwEdsqdiOUVOhMYX82XfzjrOeAGV6c4N/L3TDqY5m48aSDFWvD4Y0i8UIcd1ZAHcE&p=
+12/04/26 04:02:29 PM [   HTTPListener443]   From: WindowsLicenseManager
+12/04/26 04:02:29 PM [   HTTPListener443]   User-Agent: WindowsLicenseManager/26100.1.amd64fre.ge_release.240331-1435-9974
+12/04/26 04:02:29 PM [   HTTPListener443]   MS-CV: crhe3hiiVUO0kFrM.5
+12/04/26 04:02:29 PM [   HTTPListener443]   Content-Length: 761
+12/04/26 04:02:29 PM [   HTTPListener443]   Host: licensing.mp.microsoft.com
+12/04/26 04:02:29 PM [   HTTPListener443]   
+12/04/26 04:02:29 PM [   HTTPListener443]   
+12/04/26 04:02:29 PM [   HTTPListener443] b'  {"clientChallenge":"PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiID8+PENsaWVudENoYWxsZW5nZSB4bWxuczp4c2k9Imh0dHA6Ly93d3cudzMub3JnLzIwMDEvWE1MU2NoZW1hLWluc3RhbmNlIiB4bWxuczp4c2Q9Imh0dHA6Ly93d3cudzMub3JnLzIwMDEvWE1MU2NoZW1hIiB4bWxucz0iaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS9vbmVzdG9yZS9zZWN1cml0eS9ta21zL0xpY1JlcS92MSIgVmVyc2lvbj0iMiI+PExpY2Vuc2VQcm90b2NvbFZlcnNpb24+NTwvTGljZW5zZVByb3RvY29sVmVyc2lvbj48U2lnbmluZ0tleVZlcnNpb24+MTwvU2lnbmluZ0tleVZlcnNpb24+PENsaWVudFZlcnNpb24+MjwvQ2xpZW50VmVyc2lvbj48L0NsaWVudENoYWxsZW5nZT4=","concurrencyMode":"Rude","contentId":"2907b935-0ea5-dca1-85a7-75597491a18b","deviceContext":{"hardwareManufacturer":"Public","hardwareType":"Public","mobileOperator":"Public"},"licenseVersion":4,"market":"IN","needKey":true,"users":{}}'
+12/04/26 04:02:29 PM [   HTTPListener443] Storing HTTP POST headers and data to http_20261204_160229.txt.
+12/04/26 04:02:29 PM [          Diverter] svchost.exe (9116) requested UDP 239.255.255.250:1900
+12/04/26 04:02:33 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:02:33 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:02:33 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:02:33 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:02:33 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:02:33 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:02:33 PM [    HTTPListener80]   
+12/04/26 04:02:33 PM [    HTTPListener80]   
+12/04/26 04:02:35 PM [          Diverter] svchost.exe (9116) requested UDP 239.255.255.250:1900
+12/04/26 04:02:38 PM [          Diverter] System (4) requested UDP 172.16.19.255:138
+12/04/26 04:02:38 PM [          Diverter] svchost.exe (9116) requested UDP 239.255.255.250:1900
+12/04/26 04:02:43 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:02:43 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:02:43 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:02:43 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:02:43 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:02:43 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:02:43 PM [    HTTPListener80]   
+12/04/26 04:02:43 PM [    HTTPListener80]   
+12/04/26 04:02:58 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:02:58 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:02:58 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:02:58 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:02:58 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:02:58 PM [    HTTPListener80]   
+12/04/26 04:02:58 PM [    HTTPListener80]   
+12/04/26 04:03:18 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:03:18 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:03:18 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:03:18 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:03:18 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:03:18 PM [    HTTPListener80]   
+12/04/26 04:03:18 PM [    HTTPListener80]   
+12/04/26 04:03:28 PM [        DNS Server] Received A request for domain 'ctldl.windowsupdate.com' from svchost.exe (1244)
+12/04/26 04:03:28 PM [          Diverter] svchost.exe (1148) requested TCP 192.0.2.123:80
+12/04/26 04:03:28 PM [    HTTPListener80]   GET /msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?b3b19157361ae8a5 HTTP/1.1
+12/04/26 04:03:28 PM [    HTTPListener80]   Connection: Keep-Alive
+12/04/26 04:03:28 PM [    HTTPListener80]   Accept: */*
+12/04/26 04:03:28 PM [    HTTPListener80]   If-Modified-Since: Tue, 20 Oct 2026 18:02:59 GMT
+12/04/26 04:03:28 PM [    HTTPListener80]   If-None-Match: "7e83fa3dbd60dd1:0"
+12/04/26 04:03:28 PM [    HTTPListener80]   User-Agent: Microsoft-CryptoAPI/10.0
+12/04/26 04:03:28 PM [    HTTPListener80]   Host: ctldl.windowsupdate.com
+12/04/26 04:03:28 PM [    HTTPListener80]   
+12/04/26 04:03:28 PM [    HTTPListener80]   
+12/04/26 04:03:28 PM [        DNS Server] Received A request for domain 'ctldl.windowsupdate.com' from svchost.exe (1244)
+12/04/26 04:03:28 PM [    HTTPListener80]   GET /msdownload/update/v3/static/trustedr/en/authrootstl.cab?0497471d339bb8fa HTTP/1.1
+12/04/26 04:03:28 PM [    HTTPListener80]   Connection: Keep-Alive
+12/04/26 04:03:28 PM [    HTTPListener80]   Accept: */*
+12/04/26 04:03:28 PM [    HTTPListener80]   If-Modified-Since: Mon, 16 Nov 2026 18:08:56 GMT
+12/04/26 04:03:28 PM [    HTTPListener80]   If-None-Match: "5cd2958bf575dd1:0"
+12/04/26 04:03:28 PM [    HTTPListener80]   User-Agent: Microsoft-CryptoAPI/10.0
+12/04/26 04:03:28 PM [    HTTPListener80]   Host: ctldl.windowsupdate.com
+12/04/26 04:03:28 PM [    HTTPListener80]   
+12/04/26 04:03:28 PM [    HTTPListener80]   
+12/04/26 04:03:28 PM [        DNS Server] Received A request for domain 'ctldl.windowsupdate.com' from svchost.exe (1244)
+12/04/26 04:03:28 PM [    HTTPListener80]   GET /msdownload/update/v3/static/trustedr/en/pinrulesstl.cab?e1ff0a55d9df3c5f HTTP/1.1
+12/04/26 04:03:28 PM [    HTTPListener80]   Connection: Keep-Alive
+12/04/26 04:03:28 PM [    HTTPListener80]   Accept: */*
+12/04/26 04:03:28 PM [    HTTPListener80]   If-Modified-Since: Fri, 02 Jun 2017 17:39:05 GMT
+12/04/26 04:03:28 PM [    HTTPListener80]   If-None-Match: "80424021c7dbd21:0"
+12/04/26 04:03:28 PM [    HTTPListener80]   User-Agent: Microsoft-CryptoAPI/10.0
+12/04/26 04:03:28 PM [    HTTPListener80]   Host: ctldl.windowsupdate.com
+12/04/26 04:03:28 PM [    HTTPListener80]   
+12/04/26 04:03:28 PM [    HTTPListener80]   
+12/04/26 04:03:44 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:03:44 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:03:44 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:03:44 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:03:44 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:03:44 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:03:44 PM [    HTTPListener80]   
+12/04/26 04:03:44 PM [    HTTPListener80]   
+12/04/26 04:03:54 PM [          Diverter] svchost.exe (1244) requested UDP 172.16.19.137:53
+12/04/26 04:03:54 PM [        DNS Server] Received A request for domain 'nav.smartscreen.microsoft.com' from svchost.exe (1244)
+12/04/26 04:03:54 PM [        DNS Server] Received A request for domain 'checkappexec.microsoft.com' from svchost.exe (1244)
+12/04/26 04:03:54 PM [          Diverter] smartscreen.exe (1056) requested TCP 192.0.2.123:443
+12/04/26 04:03:55 PM [   HTTPListener443]   POST /windows/browser/edge/actions HTTP/1.1
+12/04/26 04:03:55 PM [   HTTPListener443]   Connection: Keep-Alive
+12/04/26 04:03:55 PM [   HTTPListener443]   Content-Type: application/json; charset=utf-8
+12/04/26 04:03:55 PM [   HTTPListener443]   Authorization: SmartScreenHash eyJhdXRoSWQiOiI0ZDMzMzlmNy1hYTliLTQ0YjItYTM0Ny1hNjAzMWFlZWNhZTIiLCAia2V5IjoiT3NHRTJvREtwV2pySWxtamRWSm00QT09IiwgImhhc2giOiIxQ2pWVzJ5TmtHND0ifQ==
+12/04/26 04:03:55 PM [   HTTPListener443]   User-Agent: WebDefenseClient
+12/04/26 04:03:55 PM [   HTTPListener443]   Content-Length: 1996
+12/04/26 04:03:55 PM [   HTTPListener443]   Host: nav.smartscreen.microsoft.com
+12/04/26 04:03:55 PM [   HTTPListener443]   
+12/04/26 04:03:55 PM [   HTTPListener443]   
+12/04/26 04:03:55 PM [   HTTPListener443] b'  {"identity":{"user":{"locale":"en-US"},"device":{"id":null,"customId":null,"onlineIdTicket":"eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2Q0JDLUhTNTEyIiwia2lkIjoiRHM5VXFYa280WE4wOUNXcEY4MU8zMzEzN3ZBTlN6ckNuYVhSSnE3a0FmcyIsInppcCI6IkRFRiJ9..u2zKMuP8n3ERT3bA1L5IlA.SpQe-1hvxBOCYT-1vRff0Ccm7n0ZFYIHkKj6TB0B2WbLjvmfVUX-9VM8wu-1hEuPIdWOzKylRULYE-0Xp-wr77B3NLtUGPtYolUoyigSMYstBkeFJ9tjtpjjGBAZWBOqlN4MW1eL3z3ZqBuE07INBaf3FZVwZi2N_Y-pqgAzNxIGzgpFUl-G-c2Ej-rVZccfIR4pa1h-5DSvOkLCBy8ME7K91xmetD_7ulS2523wsRVY3Vsx5SAHSS7oHFGM7_P-B9xMsec5ydhEqlZyw3Xv7iIO3-Gasqw9LgF4KsoRaCwEeFs6CLYqNSmGRs14XHmUJSOx_6Y-B_x4NwNDvObZDmnOaLzuWJ2BqtEyvzLcNPUTToxmLAzX6eY_9n8zJcdDmdglZ_st5sqci2DEhMdspmjlM5uFKISioN1sZSI7Z_SgFmUBwhYmNYEJ7y5vRNVQEzUmWF7T5w1-37TAqtxgreVAQwSuv6Pil4b63G1qAETt1T-iPEXyEYxs0qzKkzC1mGSQTpdpW4CIltW5TtIv0dOhhLmazTbTIySzGg2kDR34v_mM4FpYILRXBW6ogHJm8aV7U8SRQR3KovVb6XFLhNFG41-eXor1drlzGokGCGu05nF6sE4UOFLz-Z-q4woRSbU1hyuGB7ddY2V-4kfzqPMaiJ-6Ibl-xLsQ0VaX-AJAU3SFHNK2eR-PwyguElSY8UZmd2ENxiqwYsQStLfciXDdC-9us78YopzwftJ7RZOVt4UKG6MuPDtfKO4v1Uc_1l3o5bhlWSf6HPffk56bjglpG7JEiN9GhMa2GLkmrJ9nisuW7fK9rmyROPM80MY46epjeiaVxePRp0b4Femez6mdjPmF_2MY1GxkcEl4LVbmc3fDnG2jv2Bkvzqwb0dY6d3g5cAFK-TUvMy7Q8vXDooGQJkZFQ-IHsJwI0QHpEWyM5Pze0bIZpO3TQgYalNIr-FjEAvIAoPysyjLWOiyQETA9G3U2OOQt9RVFBMUwk22M2qsWDTbolicMSLsRBlFAp-7rXeWTBOn-dNblaR4wc9oY3QH65YBm9G9Drde3x7Ovi88BFqZaDOCUx9rIXcG2jpMwUKHpbpV0UFp1ZYgyxhym1cjhWqISy92EJu-4LycmLDkiWhb-uGOulO2guOivWHSTpX1fRwaFhTv6p3vtL1CJUkH9Zn4VLT8jJp3ri3sBXnBEVlpgyk5WoTRM3TTuFVwftZ516H-yOXu-0LK-A.fOTYv4SzbTzHW4o3O9W1JUmxcS_N0X-A8jTNXAZIgxA","family":3,"locale":"en-US","osVersion":"10.0.26300.9974.ge_release","browser":{"internetExplorer":"9.11.26100.0"},"netJoinStatus":2,"enterprise":{},"cloudSku":false,"architecture":9},"caller":{"locale":"en-US","name":"","version":""},"client":{"version":"281483737628672","data":{"windowsSettings":"1.0-0"}}},"debugInfo":{"ping":"6412aefe-bacb-4ce6-8380-e0863ebe96b3:e3cffff7-d652-4da7-9c31-8495d6689423"},"correlationId":"6fcb08bf-d100-422d-93d9-3962b4969246"}'
+12/04/26 04:03:55 PM [   HTTPListener443] Storing HTTP POST headers and data to http_20261204_160355.txt.
+12/04/26 04:03:55 PM [   HTTPListener443]   POST /windows/shell/service/beforeExecute/2 HTTP/1.1
+12/04/26 04:03:55 PM [   HTTPListener443]   Connection: Keep-Alive
+12/04/26 04:03:55 PM [   HTTPListener443]   Content-Type: application/json; charset=utf-8
+12/04/26 04:03:55 PM [   HTTPListener443]   Authorization: SmartScreenHash eyJhdXRoSWQiOiI0ZDMzMzlmNy1hYTliLTQ0YjItYTM0Ny1hNjAzMWFlZWNhZTIiLCAia2V5IjoiMGJ4bmR1bEZ3MkIvdVNDbndrdXNTdz09IiwgImhhc2giOiJlMit2Yzh1Y2lpOD0ifQ==
+12/04/26 04:03:55 PM [   HTTPListener443]   User-Agent: WebDefenseClient
+12/04/26 04:03:55 PM [   HTTPListener443]   Content-Length: 2639
+12/04/26 04:03:55 PM [   HTTPListener443]   Host: checkappexec.microsoft.com
+12/04/26 04:03:55 PM [   HTTPListener443]   
+12/04/26 04:03:55 PM [   HTTPListener443]   
+12/04/26 04:03:55 PM [   HTTPListener443] b'  {"apphelpBlock":false,"authenticode":null,"binaryType":332,"config":{"user":{"uriReputation":{"enforcedByPolicy":false,"level":"warn"}},"device":{"appControl":{"level":"anywhere"},"appReputation":{"enforcedByPolicy":false,"level":"warn"}}},"correlationId":"422B00CB-02CE-4990-ACB4-87E3E891897A","fileId":"000027d99fbca067f478bb91cdbcb92f13a828b00859","hash":"Oulvc9gF4dOZUlPbTZEDANhELqYDc3oUKLYTBh5/Yec=","identity":{"user":{"locale":"en-US"},"device":{"id":null,"customId":"adac251e-2df0-4ebe-8ed1-52c50fcbab88","onlineIdTicket":"eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2Q0JDLUhTNTEyIiwia2lkIjoiRHM5VXFYa280WE4wOUNXcEY4MU8zMzEzN3ZBTlN6ckNuYVhSSnE3a0FmcyIsInppcCI6IkRFRiJ9..u2zKMuP8n3ERT3bA1L5IlA.SpQe-1hvxBOCYT-1vRff0Ccm7n0ZFYIHkKj6TB0B2WbLjvmfVUX-9VM8wu-1hEuPIdWOzKylRULYE-0Xp-wr77B3NLtUGPtYolUoyigSMYstBkeFJ9tjtpjjGBAZWBOqlN4MW1eL3z3ZqBuE07INBaf3FZVwZi2N_Y-pqgAzNxIGzgpFUl-G-c2Ej-rVZccfIR4pa1h-5DSvOkLCBy8ME7K91xmetD_7ulS2523wsRVY3Vsx5SAHSS7oHFGM7_P-B9xMsec5ydhEqlZyw3Xv7iIO3-Gasqw9LgF4KsoRaCwEeFs6CLYqNSmGRs14XHmUJSOx_6Y-B_x4NwNDvObZDmnOaLzuWJ2BqtEyvzLcNPUTToxmLAzX6eY_9n8zJcdDmdglZ_st5sqci2DEhMdspmjlM5uFKISioN1sZSI7Z_SgFmUBwhYmNYEJ7y5vRNVQEzUmWF7T5w1-37TAqtxgreVAQwSuv6Pil4b63G1qAETt1T-iPEXyEYxs0qzKkzC1mGSQTpdpW4CIltW5TtIv0dOhhLmazTbTIySzGg2kDR34v_mM4FpYILRXBW6ogHJm8aV7U8SRQR3KovVb6XFLhNFG41-eXor1drlzGokGCGu05nF6sE4UOFLz-Z-q4woRSbU1hyuGB7ddY2V-4kfzqPMaiJ-6Ibl-xLsQ0VaX-AJAU3SFHNK2eR-PwyguElSY8UZmd2ENxiqwYsQStLfciXDdC-9us78YopzwftJ7RZOVt4UKG6MuPDtfKO4v1Uc_1l3o5bhlWSf6HPffk56bjglpG7JEiN9GhMa2GLkmrJ9nisuW7fK9rmyROPM80MY46epjeiaVxePRp0b4Femez6mdjPmF_2MY1GxkcEl4LVbmc3fDnG2jv2Bkvzqwb0dY6d3g5cAFK-TUvMy7Q8vXDooGQJkZFQ-IHsJwI0QHpEWyM5Pze0bIZpO3TQgYalNIr-FjEAvIAoPysyjLWOiyQETA9G3U2OOQt9RVFBMUwk22M2qsWDTbolicMSLsRBlFAp-7rXeWTBOn-dNblaR4wc9oY3QH65YBm9G9Drde3x7Ovi88BFqZaDOCUx9rIXcG2jpMwUKHpbpV0UFp1ZYgyxhym1cjhWqISy92EJu-4LycmLDkiWhb-uGOulO2guOivWHSTpX1fRwaFhTv6p3vtL1CJUkH9Zn4VLT8jJp3ri3sBXnBEVlpgyk5WoTRM3TTuFVwftZ516H-yOXu-0LK-A.fOTYv4SzbTzHW4o3O9W1JUmxcS_N0X-A8jTNXAZIgxA","family":3,"locale":"en-US","osVersion":"10.0.26300.9974.ge_release","browser":{"internetExplorer":"9.11.26100.0"},"netJoinStatus":2,"enterprise":{},"cloudSku":false,"architecture":9},"caller":{"locale":"en-US","name":"","process":{"id":5088,"creationTime":1796379928000424,"application":{"path":"C:\\\\Windows\\\\explorer.exe","$type":"win32"}},"version":""},"client":{"version":"281483737628672","data":{}}},"motw":{"HostUrl":"http://172.16.19.1:8000/\\u0000","ZoneId":"3"},"path":{"driveType":3,"fileName":"jigsaw.exe"},"programId":"0006a844b15410ae848c413caddec39dc6c100000000","publisher":null,"size":290304,"uxEnabled":true,"verb":"open","version":10414574138430927}'
+12/04/26 04:03:55 PM [   HTTPListener443] Storing HTTP POST headers and data to http_20261204_160355.txt.
+12/04/26 04:04:14 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:04:14 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:04:14 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:04:14 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:04:14 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:04:14 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:04:14 PM [    HTTPListener80]   
+12/04/26 04:04:14 PM [    HTTPListener80]   
+12/04/26 04:04:18 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:18 PM [          Diverter] rundll32.exe (7888) requested TCP 192.0.2.123:443
+12/04/26 04:04:18 PM [        DNS Server] Received A request for domain 'pti.store.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:18 PM [          Diverter] svchost.exe (1424) requested TCP 192.0.2.123:443
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:19 PM [          Diverter] taskhostw.exe (444) requested TCP 192.0.2.123:443
+12/04/26 04:04:19 PM [   HTTPListener443]   POST /v1/client/registerdevice HTTP/1.1
+12/04/26 04:04:19 PM [   HTTPListener443]   Connection: Keep-Alive
+12/04/26 04:04:19 PM [   HTTPListener443]   Content-Type: application/json
+12/04/26 04:04:19 PM [   HTTPListener443]   Authorization: Bearer MSAHW1.0=eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2Q0JDLUhTNTEyIiwia2lkIjoiVzM3TjlkQmRsWW5YQ2RrWmxxRkdZSjR1SkExdXRhZThRU2tBY0RaNnlyOCIsInppcCI6IkRFRiJ9..Hb5SMwi-aryjECNzJYAozA.XjlyQq15rOHTxlR9VlEamSow-f_tMvUHGbjcG4AD5BeO4kY68uEkk3Xywq6BbBvm8Z-XF_VWeRbbxHWuKgKXeKLbd4C4WmShl61jNp8ptr_i1eHb5YjjwIgmqCyIh63Nt66FNZIfp0W7k4ctgk4u8Bk8L18g3rMBCexCxw2Gm9xpwo8ApbICWfoiWDcNe6OCUiYsHMTi1nxMMA7BAZkl4FgAcUxvgdsdNr_fYA39N8u5axvHSgIcEFDwqOVJUg7l4fGvlSUI5FAg2jVY2uvNI-7X2C51x3rCuHXwXi6Q5zCyfwRSIQ8cGHLHabigNfnfY7_3ZGzzgsNz6F4mkCzGdmN6Rfwr0JFdGuLzqH1Z2rTMiNyw66hUuKD7xF5hVP0r_QkMVb1Huwd-dNznrcFY_rb45jvxqMLRqnoowuokVi5aRtrZmfV2AJ2MUGc6XyjbqEHgEJd8qd0nxhsgj1apbuPtviayDR8l79ALJsMjwebUDxyZzXMX8m3zW-oNYhI9tpExXydpna587FupGVL5OJa0SMnGpq3aZpj8DycnVgkKfHyqUHEOCphHe2IkBcD8YRHVn07MTkoLTSoDAMtZFN2Y1z6bYkHUpaMWn9R9hufN2mLppBKJKloTDBT6T2OVo0m1PI9reksXj_Wy_GnDKiJ937b43zFvsfz3Iy8_d5ZDU498eufh2ncmvw7ctPBPvUJo_DbtqUNNCpvpyGv8g3Qcxecc_IjWqbWwGk8Ao2z14fImZvB92faD76mR6-aD522YJsJ8v78caMWfhdYggc-hhmIoEl7mikHnkrI9m3PdhB56EMfyxBuKLkTXvB5K_-_PWVBBaB9r7uxV7rZWgbYCsGcpV_4_vS_0s3u5Q0cB21X3Fo932UOyJKhlvJ66vQ5dQ7pQHUzWdFclhkatHCQmY6fy5Quwp-lkxDFwdn8S21qJlZbBpo4OtbdXHbqrra-DIfYxSjJUwmuRk0u7ra_QbXkjKdm_uxJOu5H3jQkwaOfAKoNHt0TXDEfk4wVE5CwJKrwD5-repmRpe2jxrhl91ok17i_IaRe79-kJaorI5PEwTGRmtlIWRWg82Vnl0KRcoRbyBIz02ww2vJWK6JadMHaG3E5NNPsVhsY-kTt2ebZdHulUnwP_p6ipO49pbVl4XBucA9MYn3UFBk-sf0aWbuwYLLp5R1tXdwHsnw416u6bbLL8m4RdE8ak_Yxww1-hwkzyL7qvRvQdfnOM92fCPix7d_w9-6CAMzefyShpcNYs4galryXXlOByRrV-rDqq8VqlbVU3rJ9bdhL6lTQWQrDuarGpSl6weAoftSSzELcVBEzQrFDMM5bAzRoTV3tj5YdEVMtcGFJVJErGdRgWfRt4YftakikHq-99hfGdHiaeTZS8LFd9qtL06xU5I8Vy1e5yMOvCqR7eIuxqUYd0UqLrWWAWnZaxIuOffcNGdmMz8xjXDlyFWRgyMr_x6fg_eg7EPaU17i-Mutzq1HJxwiP78Nuey1velDu6BvGTike4ygsH-QewAK2D8W6UhJbJGDOWswbInvm0weCHQiM1DNYABIaLU2SAQWM-S1NxtHqAIzP5KpcOpbCXPinexStjeMCk2Ze1u_jq5Lv_Ffd4HORmFfSs1X1pNIG78fvuxP5QBhaKpkEBblovXwrc0mkCWY_0Vk8VabI7V1DdUGO5wg5lxShapIx9sHaqhsv1_YNGrz43CJ7JiS1grBElw3kJXH47NlLM1WKAClO-D6o00g0OVasQADmjEk2eUu44pXpH-SAFL1h_i6lrxw_YWc_jF1EGSnzQLU4nS96aAr-GekP4t9oeogwTYXGEWhpodVprcXH6oNxkykxBJcG82LtPRuQf2jaAp9QRrsIT1oIUo6HDoRug2GmyrNH596S4cKzZixrdaCMNTgESGMX9scUVXlnlcg18fTwF2b1PW7Xto9AAzkYj5cqueZS6SVoWvhj3zfJmxoJEpROj7ALGrV-GMDyhLjbz_PgRACzUdaT5PzUfmI0cbd8sZhiTxAt6KwEaOitzgChmXrihiC9q.4nBIL0QZc8vG4qYR4Mze_237yqAk2gUZM164GrICi_A
+12/04/26 04:04:19 PM [   HTTPListener443]   User-Agent: PTI/1.0
+12/04/26 04:04:19 PM [   HTTPListener443]   MS-CV: Six0g/lTq0GyoXCS.1
+12/04/26 04:04:19 PM [   HTTPListener443]   Content-Length: 207
+12/04/26 04:04:19 PM [   HTTPListener443]   Host: pti.store.microsoft.com
+12/04/26 04:04:19 PM [   HTTPListener443]   
+12/04/26 04:04:19 PM [   HTTPListener443]   
+12/04/26 04:04:19 PM [   HTTPListener443] b'  {"channelUri":"https://wns2-pn1p.notify.windows.com/?token=AwYAAAD2GVGnqxXB8rAHlJH0ItBoYtn85uGPIxF%2fJGY77h71wBXJj8XcRqWUhPNa1gAD6%2bQ26qtRlAeHVJtm6mkP4nRnsE6Yt%2fvGU5qLEeNjV9kYbTe6NmWqj1GT%2f219uBqvbj4%3d"}'
+12/04/26 04:04:19 PM [   HTTPListener443] Storing HTTP POST headers and data to http_20261204_160419.txt.
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:19 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:20 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:20 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:20 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:20 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:20 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:20 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:21 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:21 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:21 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:21 PM [        DNS Server] Received A request for domain 'checkappexec.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:21 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:21 PM [          Diverter] smartscreen.exe (1056) requested TCP 192.0.2.123:443
+12/04/26 04:04:21 PM [          Diverter] taskhostw.exe (444) requested TCP 192.0.2.123:443
+12/04/26 04:04:21 PM [   HTTPListener443]   POST /windows/shell/service/beforeExecute/2 HTTP/1.1
+12/04/26 04:04:21 PM [   HTTPListener443]   Connection: Keep-Alive
+12/04/26 04:04:21 PM [   HTTPListener443]   Content-Type: application/json; charset=utf-8
+12/04/26 04:04:21 PM [   HTTPListener443]   Authorization: SmartScreenHash eyJhdXRoSWQiOiI0ZDMzMzlmNy1hYTliLTQ0YjItYTM0Ny1hNjAzMWFlZWNhZTIiLCAia2V5IjoicEdhRjdNYkF0YnhlRWxWTm1MTnBCZz09IiwgImhhc2giOiJBa3pGRS9MRTk3QT0ifQ==
+12/04/26 04:04:21 PM [   HTTPListener443]   User-Agent: WebDefenseClient
+12/04/26 04:04:21 PM [   HTTPListener443]   Content-Length: 2651
+12/04/26 04:04:21 PM [   HTTPListener443]   Host: checkappexec.microsoft.com
+12/04/26 04:04:21 PM [   HTTPListener443]   
+12/04/26 04:04:21 PM [   HTTPListener443]   
+12/04/26 04:04:21 PM [   HTTPListener443] b'  {"apphelpBlock":false,"authenticode":null,"binaryType":332,"config":{"user":{"uriReputation":{"enforcedByPolicy":false,"level":"warn"}},"device":{"appControl":{"level":"anywhere"},"appReputation":{"enforcedByPolicy":false,"level":"warn"}}},"correlationId":"64D46802-551B-4E84-A727-2C8E72D42B63","fileId":"000027d99fbca067f478bb91cdbcb92f13a828b00859","hash":"Oulvc9gF4dOZUlPbTZEDANhELqYDc3oUKLYTBh5/Yec=","identity":{"user":{"locale":"en-US"},"device":{"id":null,"customId":"4985c724-a63a-4387-a929-1310cdad10df","onlineIdTicket":"eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2Q0JDLUhTNTEyIiwia2lkIjoiRHM5VXFYa280WE4wOUNXcEY4MU8zMzEzN3ZBTlN6ckNuYVhSSnE3a0FmcyIsInppcCI6IkRFRiJ9..u2zKMuP8n3ERT3bA1L5IlA.SpQe-1hvxBOCYT-1vRff0Ccm7n0ZFYIHkKj6TB0B2WbLjvmfVUX-9VM8wu-1hEuPIdWOzKylRULYE-0Xp-wr77B3NLtUGPtYolUoyigSMYstBkeFJ9tjtpjjGBAZWBOqlN4MW1eL3z3ZqBuE07INBaf3FZVwZi2N_Y-pqgAzNxIGzgpFUl-G-c2Ej-rVZccfIR4pa1h-5DSvOkLCBy8ME7K91xmetD_7ulS2523wsRVY3Vsx5SAHSS7oHFGM7_P-B9xMsec5ydhEqlZyw3Xv7iIO3-Gasqw9LgF4KsoRaCwEeFs6CLYqNSmGRs14XHmUJSOx_6Y-B_x4NwNDvObZDmnOaLzuWJ2BqtEyvzLcNPUTToxmLAzX6eY_9n8zJcdDmdglZ_st5sqci2DEhMdspmjlM5uFKISioN1sZSI7Z_SgFmUBwhYmNYEJ7y5vRNVQEzUmWF7T5w1-37TAqtxgreVAQwSuv6Pil4b63G1qAETt1T-iPEXyEYxs0qzKkzC1mGSQTpdpW4CIltW5TtIv0dOhhLmazTbTIySzGg2kDR34v_mM4FpYILRXBW6ogHJm8aV7U8SRQR3KovVb6XFLhNFG41-eXor1drlzGokGCGu05nF6sE4UOFLz-Z-q4woRSbU1hyuGB7ddY2V-4kfzqPMaiJ-6Ibl-xLsQ0VaX-AJAU3SFHNK2eR-PwyguElSY8UZmd2ENxiqwYsQStLfciXDdC-9us78YopzwftJ7RZOVt4UKG6MuPDtfKO4v1Uc_1l3o5bhlWSf6HPffk56bjglpG7JEiN9GhMa2GLkmrJ9nisuW7fK9rmyROPM80MY46epjeiaVxePRp0b4Femez6mdjPmF_2MY1GxkcEl4LVbmc3fDnG2jv2Bkvzqwb0dY6d3g5cAFK-TUvMy7Q8vXDooGQJkZFQ-IHsJwI0QHpEWyM5Pze0bIZpO3TQgYalNIr-FjEAvIAoPysyjLWOiyQETA9G3U2OOQt9RVFBMUwk22M2qsWDTbolicMSLsRBlFAp-7rXeWTBOn-dNblaR4wc9oY3QH65YBm9G9Drde3x7Ovi88BFqZaDOCUx9rIXcG2jpMwUKHpbpV0UFp1ZYgyxhym1cjhWqISy92EJu-4LycmLDkiWhb-uGOulO2guOivWHSTpX1fRwaFhTv6p3vtL1CJUkH9Zn4VLT8jJp3ri3sBXnBEVlpgyk5WoTRM3TTuFVwftZ516H-yOXu-0LK-A.fOTYv4SzbTzHW4o3O9W1JUmxcS_N0X-A8jTNXAZIgxA","family":3,"locale":"en-US","osVersion":"10.0.26300.9974.ge_release","browser":{"internetExplorer":"9.11.26100.0"},"netJoinStatus":2,"enterprise":{},"cloudSku":false,"architecture":9},"caller":{"locale":"en-US","name":"","process":{"id":1092,"creationTime":1796380461036470,"application":{"path":"C:\\\\Users\\\\victim\\\\Desktop\\\\jigsaw.exe","$type":"win32"}},"version":""},"client":{"version":"281483737628672","data":{}}},"motw":{"HostUrl":"http://172.16.19.1:8000/\\u0000","ZoneId":"3"},"path":{"driveType":3,"fileName":"drpbx.exe"},"programId":"0006a844b15410ae848c413caddec39dc6c100000000","publisher":null,"size":290304,"uxEnabled":true,"verb":"open","version":10414574138430927}'
+12/04/26 04:04:21 PM [   HTTPListener443] Storing HTTP POST headers and data to http_20261204_160421.txt.
+12/04/26 04:04:21 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:22 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:22 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:26 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:26 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:26 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:26 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:26 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:27 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:28 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:28 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:28 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:28 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:28 PM [        DNS Server] Received A request for domain 'settings-win.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:04:44 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:04:44 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:04:44 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:04:44 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:04:44 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:04:44 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:04:44 PM [    HTTPListener80]   
+12/04/26 04:04:44 PM [    HTTPListener80]   
+12/04/26 04:05:14 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:05:14 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:05:14 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:05:14 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:05:14 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:05:14 PM [    HTTPListener80]   
+12/04/26 04:05:14 PM [    HTTPListener80]   
+12/04/26 04:05:19 PM [        DNS Server] Received A request for domain 'ctldl.windowsupdate.com' from svchost.exe (1244)
+12/04/26 04:05:19 PM [          Diverter] svchost.exe (1148) requested TCP 192.0.2.123:80
+12/04/26 04:05:19 PM [    HTTPListener80]   GET /msdownload/update/v3/static/trustedr/en/disallowedcertstl.cab?22e91d787060af1d HTTP/1.1
+12/04/26 04:05:19 PM [    HTTPListener80]   Connection: Keep-Alive
+12/04/26 04:05:19 PM [    HTTPListener80]   Accept: */*
+12/04/26 04:05:19 PM [    HTTPListener80]   If-Modified-Since: Tue, 20 Oct 2026 18:02:59 GMT
+12/04/26 04:05:19 PM [    HTTPListener80]   If-None-Match: "7e83fa3dbd60dd1:0"
+12/04/26 04:05:19 PM [    HTTPListener80]   User-Agent: Microsoft-CryptoAPI/10.0
+12/04/26 04:05:19 PM [    HTTPListener80]   Host: ctldl.windowsupdate.com
+12/04/26 04:05:19 PM [    HTTPListener80]   
+12/04/26 04:05:19 PM [    HTTPListener80]   
+12/04/26 04:05:44 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:05:44 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:05:44 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:05:44 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:05:44 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:05:44 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:05:44 PM [    HTTPListener80]   
+12/04/26 04:05:44 PM [    HTTPListener80]   
+12/04/26 04:06:14 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:06:14 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:06:14 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:06:14 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:06:14 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:06:14 PM [    HTTPListener80]   
+12/04/26 04:06:14 PM [    HTTPListener80]   
+12/04/26 04:06:44 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:06:44 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:06:44 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:06:44 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:06:44 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:06:44 PM [    HTTPListener80]   
+12/04/26 04:06:44 PM [    HTTPListener80]   
+12/04/26 04:07:14 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:07:14 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:07:14 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:07:14 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:07:14 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:07:14 PM [    HTTPListener80]   
+12/04/26 04:07:14 PM [    HTTPListener80]   
+12/04/26 04:07:44 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:07:44 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:07:44 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:07:44 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:07:44 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:07:44 PM [    HTTPListener80]   
+12/04/26 04:07:44 PM [    HTTPListener80]   
+12/04/26 04:08:14 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:08:14 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:08:14 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:08:14 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:08:14 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:08:14 PM [    HTTPListener80]   
+12/04/26 04:08:14 PM [    HTTPListener80]   
+12/04/26 04:08:45 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:08:45 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:08:45 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:08:45 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:08:45 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:08:45 PM [    HTTPListener80]   
+12/04/26 04:08:45 PM [    HTTPListener80]   
+12/04/26 04:09:15 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:09:15 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:09:15 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:09:15 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:09:15 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:09:15 PM [    HTTPListener80]   
+12/04/26 04:09:15 PM [    HTTPListener80]   
+12/04/26 04:09:45 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:09:45 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:09:45 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:09:45 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:09:45 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:09:45 PM [    HTTPListener80]   
+12/04/26 04:09:45 PM [    HTTPListener80]   
+12/04/26 04:10:15 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:10:15 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:10:15 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:10:15 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:10:15 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:10:15 PM [    HTTPListener80]   
+12/04/26 04:10:15 PM [    HTTPListener80]   
+12/04/26 04:10:37 PM [          Diverter] System (4) requested UDP 172.16.19.255:138
+12/04/26 04:10:45 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:10:45 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:10:45 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:10:45 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:10:45 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:10:45 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:10:45 PM [    HTTPListener80]   
+12/04/26 04:10:45 PM [    HTTPListener80]   
+12/04/26 04:11:15 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:11:15 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:11:15 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:11:15 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:11:15 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:11:15 PM [    HTTPListener80]   
+12/04/26 04:11:15 PM [    HTTPListener80]   
+12/04/26 04:11:45 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:11:45 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:11:45 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:11:45 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:11:45 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:11:45 PM [    HTTPListener80]   
+12/04/26 04:11:45 PM [    HTTPListener80]   
+12/04/26 04:12:15 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:12:15 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:12:15 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:12:15 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:12:15 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:12:15 PM [    HTTPListener80]   
+12/04/26 04:12:15 PM [    HTTPListener80]   
+12/04/26 04:12:45 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:12:45 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:12:45 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:12:45 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:12:45 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:12:45 PM [    HTTPListener80]   
+12/04/26 04:12:45 PM [    HTTPListener80]   
+12/04/26 04:13:15 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:13:15 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:13:15 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:13:15 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:13:15 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:13:15 PM [    HTTPListener80]   
+12/04/26 04:13:15 PM [    HTTPListener80]   
+12/04/26 04:13:45 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:13:45 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:13:45 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:13:45 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:13:45 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:13:45 PM [    HTTPListener80]   
+12/04/26 04:13:45 PM [    HTTPListener80]   
+12/04/26 04:14:15 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:14:15 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:14:15 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:14:15 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:14:15 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:14:15 PM [    HTTPListener80]   
+12/04/26 04:14:15 PM [    HTTPListener80]   
+12/04/26 04:14:46 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:14:46 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:14:46 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:14:46 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:14:46 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:14:46 PM [    HTTPListener80]   
+12/04/26 04:14:46 PM [    HTTPListener80]   
+12/04/26 04:15:16 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:15:16 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:15:16 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:15:16 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:15:16 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:15:16 PM [    HTTPListener80]   
+12/04/26 04:15:16 PM [    HTTPListener80]   
+12/04/26 04:15:46 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:15:46 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:15:46 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:15:46 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:15:46 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:15:46 PM [    HTTPListener80]   
+12/04/26 04:15:46 PM [    HTTPListener80]   
+12/04/26 04:16:16 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:16:16 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:16:16 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:16:16 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:16:16 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:16:16 PM [    HTTPListener80]   
+12/04/26 04:16:16 PM [    HTTPListener80]   
+12/04/26 04:16:46 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:16:46 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:16:46 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:16:46 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:16:46 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:16:46 PM [    HTTPListener80]   
+12/04/26 04:16:46 PM [    HTTPListener80]   
+12/04/26 04:17:16 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:17:16 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:17:16 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:17:16 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:17:16 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:17:16 PM [    HTTPListener80]   
+12/04/26 04:17:16 PM [    HTTPListener80]   
+12/04/26 04:17:46 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:17:46 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:17:46 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:17:46 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:17:46 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:17:46 PM [    HTTPListener80]   
+12/04/26 04:17:46 PM [    HTTPListener80]   
+12/04/26 04:18:16 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:18:16 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:18:16 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:18:16 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:18:16 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:18:16 PM [    HTTPListener80]   
+12/04/26 04:18:16 PM [    HTTPListener80]   
+12/04/26 04:18:46 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:18:46 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:18:46 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:18:46 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:18:46 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:18:46 PM [    HTTPListener80]   
+12/04/26 04:18:46 PM [    HTTPListener80]   
+12/04/26 04:19:16 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:19:16 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:19:16 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:19:16 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:19:16 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:19:16 PM [    HTTPListener80]   
+12/04/26 04:19:16 PM [    HTTPListener80]   
+12/04/26 04:19:46 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:19:46 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:19:46 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:19:46 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:19:46 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:19:46 PM [    HTTPListener80]   
+12/04/26 04:19:46 PM [    HTTPListener80]   
+12/04/26 04:20:16 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:20:16 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:20:16 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:20:16 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:20:16 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:20:16 PM [    HTTPListener80]   
+12/04/26 04:20:16 PM [    HTTPListener80]   
+12/04/26 04:20:47 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:20:47 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:20:47 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:20:47 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:20:47 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:20:47 PM [    HTTPListener80]   
+12/04/26 04:20:47 PM [    HTTPListener80]   
+12/04/26 04:21:17 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:21:17 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:21:17 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:21:17 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:21:17 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:21:17 PM [    HTTPListener80]   
+12/04/26 04:21:17 PM [    HTTPListener80]   
+12/04/26 04:21:47 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:21:47 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:21:47 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:21:47 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:21:47 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:21:47 PM [    HTTPListener80]   
+12/04/26 04:21:47 PM [    HTTPListener80]   
+12/04/26 04:22:17 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:22:17 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:22:17 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:22:17 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:22:17 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:22:17 PM [    HTTPListener80]   
+12/04/26 04:22:17 PM [    HTTPListener80]   
+12/04/26 04:22:35 PM [          Diverter] System (4) requested UDP 172.16.19.255:138
+12/04/26 04:22:47 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:22:47 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:22:47 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:22:47 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:22:47 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:22:47 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:22:47 PM [    HTTPListener80]   
+12/04/26 04:22:47 PM [    HTTPListener80]   
+12/04/26 04:23:17 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:23:17 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:23:17 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:23:17 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:23:17 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:23:17 PM [    HTTPListener80]   
+12/04/26 04:23:17 PM [    HTTPListener80]   
+12/04/26 04:23:47 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:23:47 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:23:47 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:23:47 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:23:47 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:23:47 PM [    HTTPListener80]   
+12/04/26 04:23:47 PM [    HTTPListener80]   
+12/04/26 04:24:17 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:24:17 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:24:17 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:24:17 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:24:17 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:24:17 PM [    HTTPListener80]   
+12/04/26 04:24:17 PM [    HTTPListener80]   
+12/04/26 04:24:47 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:24:47 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:24:47 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:24:47 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:24:47 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:24:47 PM [    HTTPListener80]   
+12/04/26 04:24:47 PM [    HTTPListener80]   
+12/04/26 04:25:18 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:25:18 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:25:18 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:25:18 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:25:18 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:25:18 PM [    HTTPListener80]   
+12/04/26 04:25:18 PM [    HTTPListener80]   
+12/04/26 04:25:32 PM [        DNS Server] Received A request for domain 'tas02.sls.update.microsoft.com' from svchost.exe (1244)
+12/04/26 04:25:32 PM [          Diverter] svchost.exe (5592) requested TCP 192.0.2.123:443
+12/04/26 04:25:33 PM [   HTTPListener443]   GET /SLS/%7B855E8A7C-ECB4-4CA3-B045-1DFA50104289%7D/x64/10.0.26300.9974/0?CH=271&L=en-US&P=&PT=0x30&WUA=1511.2611.5012.0&MK=VMware%2C+Inc.&MD=VMware20%2C1 HTTP/1.1
+12/04/26 04:25:33 PM [   HTTPListener443]   Connection: Keep-Alive
+12/04/26 04:25:33 PM [   HTTPListener443]   Accept: */*
+12/04/26 04:25:33 PM [   HTTPListener443]   User-Agent: Windows-Update-Agent/1511.2611.5012.0 Client-Protocol/2.90
+12/04/26 04:25:33 PM [   HTTPListener443]   MS-CV: rpfH3Eq2mEyM5wiP.1.4.1.0.0.3
+12/04/26 04:25:33 PM [   HTTPListener443]   Host: tas02.sls.update.microsoft.com
+12/04/26 04:25:33 PM [   HTTPListener443]   
+12/04/26 04:25:33 PM [   HTTPListener443]   
+12/04/26 04:25:34 PM [        DNS Server] Received A request for domain 'tas02.sls.update.microsoft.com' from svchost.exe (1244)
+12/04/26 04:25:34 PM [   HTTPListener443]   GET /SLS/%7B855E8A7C-ECB4-4CA3-B045-1DFA50104289%7D/x64/10.0.26300.9974/0?CH=271&L=en-US&P=&PT=0x30&WUA=1511.2611.5012.0&MK=VMware%2C+Inc.&MD=VMware20%2C1 HTTP/1.1
+12/04/26 04:25:34 PM [   HTTPListener443]   Connection: Keep-Alive
+12/04/26 04:25:34 PM [   HTTPListener443]   Accept: */*
+12/04/26 04:25:34 PM [   HTTPListener443]   User-Agent: Windows-Update-Agent/1511.2611.5012.0 Client-Protocol/2.90
+12/04/26 04:25:34 PM [   HTTPListener443]   MS-CV: rpfH3Eq2mEyM5wiP.1.4.1.0.0.3
+12/04/26 04:25:34 PM [   HTTPListener443]   Host: tas02.sls.update.microsoft.com
+12/04/26 04:25:34 PM [   HTTPListener443]   
+12/04/26 04:25:34 PM [   HTTPListener443]   
+12/04/26 04:25:48 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:25:48 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:25:48 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:25:48 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:25:48 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:25:48 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:25:48 PM [    HTTPListener80]   
+12/04/26 04:25:48 PM [    HTTPListener80]   
+12/04/26 04:25:52 PM [        DNS Server] Received A request for domain 'self.events.data.microsoft.com' from svchost.exe (1244)
+12/04/26 04:25:52 PM [          Diverter] OneDrive.exe (6548) requested TCP 192.0.2.123:443
+12/04/26 04:25:52 PM [   HTTPListener443]   POST /OneCollector/1.0/ HTTP/1.1
+12/04/26 04:25:52 PM [   HTTPListener443]   Accept: */*
+12/04/26 04:25:52 PM [   HTTPListener443]   APIKey: 4bb4d6f7cafc4e9292f972dca2dcde42-bd019ee8-e59c-4b0f-a02c-84e72157a3ef-7485
+12/04/26 04:25:52 PM [   HTTPListener443]   Client-Id: NO_AUTH
+12/04/26 04:25:52 PM [   HTTPListener443]   Content-Encoding: deflate
+12/04/26 04:25:52 PM [   HTTPListener443]   Content-Type: application/bond-compact-binary
+12/04/26 04:25:52 PM [   HTTPListener443]   Expect: 100-continue
+12/04/26 04:25:52 PM [   HTTPListener443]   SDK-Version: EVT-Windows-C++-No-3.4.276.7
+12/04/26 04:25:52 PM [   HTTPListener443]   Upload-Time: 1796381752761
+12/04/26 04:25:52 PM [   HTTPListener443]   Host: self.events.data.microsoft.com
+12/04/26 04:25:52 PM [   HTTPListener443]   Content-Length: 567
+12/04/26 04:25:52 PM [   HTTPListener443]   Connection: Keep-Alive
+12/04/26 04:25:52 PM [   HTTPListener443]   Cache-Control: no-cache
+12/04/26 04:25:52 PM [   HTTPListener443]   
+12/04/26 04:25:52 PM [   HTTPListener443]   
+12/04/26 04:25:52 PM [   HTTPListener443] b'  e\x91\xcbn\xd40\x14\x86\x1d:\x9dKD\xa9\x90\xb8JH\x14T\x90\xaa\xd6\xc6v\x1c;\xa9\xd8\xb4\x93\x89\x18\x89\xab\x98\x96e\x94I\x9c\x915\x9dd&1-}\x84\xeeX\xf2\x00,\x98G\xa9\xb2f\xcd\x93T"\x99i\x0bR\x17\x96\xce\xf7\xff\xbe\x9c\xf3{k\xc5B\xb8\xdf\x91\xc7:(t\xa8\x8b\xd9\xf7\x1f\xbf/~^\xfc\xfasw\xfe<\xdbe\xc3!\x8by"\xa20\x89\x98t\xa9K\x13W\xd08'
+12/04/26 04:25:52 PM [   HTTPListener443] b'  \xab\x15KF\xcb\xfb\xa6\xa1n\x1f\xbe;\ts\xb9\xb3\xd1O#tf.\x89\xe2\x1d\x02\xca\x07\xa6\x01\xca\x87\xa6\xd1\x7f\x19\xedrL\xb8MX\x02\x89\xcbc\xc8\xa8m\xc3a\x14\x11(-\x9c\xb0$\xb6\xb0\x83\xdd\xf9\xfa\x17\x95\xc6\xd9I\x81<Y\x8cu6\x05\xe5#\xd38\xbbR7.\xd5\xf9\x0e\xc1\x08#\xca\t\xc6\x88\xa0p\x12s\x96\xe4\x12\x8dd\x90\xcb#\x19\x16\x12Q\x86-\x8b@\xc2,\x1b\x94\x8fMc\xde\xfe\x90J/W\xc7\xf2\xbc\xb9F9\xa2\x84"\x82\xa9\x8b\xf8y\xfb\xda\x02\xe5\xd3\xaa\xd7\xceA:\x91Z\xe62V\xad\x83t\x9cf\')(7Lc\xebI\xefp\x00/[\x81\xdd\xedm\xf8>\x83\x16b\x88'
+12/04/26 04:25:52 PM [   HTTPListener443] b'  \x8eD\x7f\xb3\xd7\x13>\xa5\x1e\x86\xf6>\x16\x90a\xdc\x85{\x1e\xb7!\xb6\x85KH\xcf\xb3\x84\xeb\xcd\x1ag\x9b\xbc\xbb\xdf\xc5\xbe\xdd\x83\x0e\xf7\xf6 \xf3\x84\x07\x9d=\x9f\xc1\xae\xef{V\x8f\x11\xe1\xdb]P>\xab\x92mnc{\xd7\xc2\xa0|Q\xe5x\xfe\xfa\xdf/\x95\xbei\xc0\x8eyoux\xaae\xa1V-\xc7\xe6\x16X\xf8Ke\xc5\x16\x02\xac]s0\t\xbf\xdd\xd4T\xba\xd4Z\xb5\x96G\xc7\xca \xcb\xbaHu]7\xaaLg\xaaA\x1c\x8cAc\\\xcd\xadZY:\xcaT:\x02\xcd\xa3\xf4jW;K\x92@\x9fN\xa5\xba\xf3\xf9\xd3[\xa5\xe5+O&\xe1\xd7#\rZ\xd3\xf1(\x08\xa3\xb1\xba\xc5\\\xd0\xac!\x1b/\xde\xa8\xcbiu]\xad/ \x97\xba\x02\x07\xac_B\x1e\xbc\x19\x0c>\x06x!\xb6r\xad\x97\x03P~Eu\xeb5u'
+12/04/26 04:25:52 PM [   HTTPListener443] b'  Y\x14\x81V\x13\xa9\xd6\x88py\x95\xb1\xcb\x84 v\xe5\xa4\xe1\xf4\x7f\xc7!\x829\xc2\x12\x95SEx\xf3L\xe5\x00\xf0\x17'
+12/04/26 04:25:52 PM [   HTTPListener443] Storing HTTP POST headers and data to http_20261204_162552.txt.
+12/04/26 04:26:18 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:26:18 PM [          Diverter] svchost.exe (1656) requested TCP 192.0.2.123:80
+12/04/26 04:26:18 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:26:18 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:26:18 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:26:18 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:26:18 PM [    HTTPListener80]   
+12/04/26 04:26:18 PM [    HTTPListener80]   
+12/04/26 04:26:48 PM [        DNS Server] Received A request for domain 'www.msftconnecttest.com' from svchost.exe (1244)
+12/04/26 04:26:48 PM [    HTTPListener80]   GET /connecttest.txt HTTP/1.1
+12/04/26 04:26:48 PM [    HTTPListener80]   Connection: Close
+12/04/26 04:26:48 PM [    HTTPListener80]   User-Agent: Microsoft NCSI
+12/04/26 04:26:48 PM [    HTTPListener80]   Host: www.msftconnecttest.com
+12/04/26 04:26:48 PM [    HTTPListener80]   
+12/04/26 04:26:48 PM [    HTTPListener80]   
+12/04/26 04:26:59 PM [           FakeNet] Stopping...
+12/04/26 04:27:02 PM [               FTP] >>> shutting down FTP server (0 active workers) <<<
+12/04/26 04:27:03 PM [          Diverter] Stopping...
+12/04/26 04:27:03 PM [          Diverter] 
+                                                                       
+                                                                       
+            NNNNNNNN        NNNNNNNNBBBBBBBBBBBBBBBBB   IIIIIIIIII                 
+            N:::::::N       N::::::NB::::::::::::::::B  I::::::::I                 
+            N::::::::N      N::::::NB::::::BBBBBB:::::B I::::::::I                 
+            N:::::::::N     N::::::NBB:::::B     B:::::BII::::::II                 
+            N::::::::::N    N::::::N  B::::B     B:::::B  I::::I      ssssssssss   
+            N:::::::::::N   N::::::N  B::::B     B:::::B  I::::I    ss::::::::::s  
+            N:::::::N::::N  N::::::N  B::::BBBBBB:::::B   I::::I  ss:::::::::::::s 
+            N::::::N N::::N N::::::N  B:::::::::::::BB    I::::I  s::::::ssss:::::s
+            N::::::N  N::::N:::::::N  B::::BBBBBB:::::B   I::::I   s:::::s  ssssss 
+            N::::::N   N:::::::::::N  B::::B     B:::::B  I::::I     s::::::s      
+            N::::::N    N::::::::::N  B::::B     B:::::B  I::::I        s::::::s   
+            N::::::N     N:::::::::N  B::::B     B:::::B  I::::I  ssssss   s:::::s 
+            N::::::N      N::::::::NBB:::::BBBBBB::::::BII::::::IIs:::::ssss::::::s
+            N::::::N       N:::::::NB:::::::::::::::::B I::::::::Is::::::::::::::s 
+            N::::::N        N::::::NB::::::::::::::::B  I::::::::I s:::::::::::ss  
+            NNNNNNNN         NNNNNNNBBBBBBBBBBBBBBBBB   IIIIIIIIII  sssssssssss    
+                                                                       
+                                                                                                               
+            ========================================================================
+                                Network-Based Indicators Summary
+            ========================================================================
+        
+12/04/26 04:27:03 PM [          Diverter] [1] Process ID: 1244, Process Name: svchost.exe
+12/04/26 04:27:03 PM [          Diverter]      Protocol: dns
+12/04/26 04:27:03 PM [          Diverter]       1.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 52337
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: self.events.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       2.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       3.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       4.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: licensing.mp.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       5.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: licensing.mp.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       6.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       7.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       8.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       9.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       10.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: ctldl.windowsupdate.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       11.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: ctldl.windowsupdate.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       12.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: ctldl.windowsupdate.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       13.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       14.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: nav.smartscreen.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       15.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: checkappexec.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       16.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       17.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       18.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: pti.store.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       19.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       20.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       21.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       22.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       23.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       24.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       25.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       26.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       27.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       28.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       29.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       30.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       31.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       32.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       33.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       34.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       35.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       36.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       37.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       38.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       39.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: checkappexec.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       40.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       41.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       42.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       43.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       44.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       45.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       46.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       47.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       48.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       49.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       50.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       51.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       52.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       53.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       54.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       55.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       56.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       57.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       58.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       59.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       60.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       61.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       62.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       63.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       64.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       65.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: settings-win.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       66.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       67.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       68.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: ctldl.windowsupdate.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       69.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       70.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       71.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       72.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       73.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       74.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       75.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       76.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       77.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       78.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       79.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       80.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       81.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       82.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       83.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       84.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       85.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       86.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       87.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       88.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       89.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       90.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       91.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       92.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       93.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       94.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       95.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       96.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       97.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       98.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       99.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       100.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       101.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       102.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       103.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       104.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       105.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       106.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       107.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       108.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       109.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: tas02.sls.update.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       110.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 58546
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: tas02.sls.update.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       111.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       112.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 63397
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: self.events.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       113.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter]       114.Transport Layer Protocol: UDP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 59638
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 172.16.19.137
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 53
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: No
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Query Type: A
+12/04/26 04:27:03 PM [          Diverter]             -Domain: www.msftconnecttest.com
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter] 
+12/04/26 04:27:03 PM [          Diverter] [2] Process ID: 6548, Process Name: OneDrive.exe
+12/04/26 04:27:03 PM [          Diverter]      Protocol: http
+12/04/26 04:27:03 PM [          Diverter]       1.Transport Layer Protocol: TCP
+12/04/26 04:27:03 PM [          Diverter]         Source port: 60966
+12/04/26 04:27:03 PM [          Diverter]         Destination IP: 192.0.2.123
+12/04/26 04:27:03 PM [          Diverter]         Destination port: 443
+12/04/26 04:27:03 PM [          Diverter]         SSL encrypted: Yes
+12/04/26 04:27:03 PM [          Diverter]         Network mode: singlehost
+12/04/26 04:27:03 PM [          Diverter]             -Method: POST
+12/04/26 04:27:03 PM [          Diverter]             -URI: /OneCollector/1.0/
+12/04/26 04:27:03 PM [          Diverter]             -Version: HTTP/1.1
+12/04/26 04:27:03 PM [          Diverter]             -Accept: */*
+12/04/26 04:27:03 PM [          Diverter]             -APIKey: 4bb4d6f7cafc4e9292f972dca2dcde42-bd019ee...
+12/04/26 04:27:03 PM [          Diverter]             -Client-Id: NO_AUTH
+12/04/26 04:27:03 PM [          Diverter]             -Content-Encoding: deflate
+12/04/26 04:27:03 PM [          Diverter]             -Content-Type: application/bond-compact-binary
+12/04/26 04:27:03 PM [          Diverter]             -Expect: 100-continue
+12/04/26 04:27:03 PM [          Diverter]             -SDK-Version: EVT-Windows-C++-No-3.4.276.7
+12/04/26 04:27:03 PM [          Diverter]             -Upload-Time: 1796380347481
+12/04/26 04:27:03 PM [          Diverter]             -Host: self.events.data.microsoft.com
+12/04/26 04:27:03 PM [          Diverter]             -Content-Length: 456
+12/04/26 04:27:03 PM [          Diverter]             -Connection: Keep-Alive
+12/04/26 04:27:03 PM [          Diverter]             -Cache-Control: no-cache

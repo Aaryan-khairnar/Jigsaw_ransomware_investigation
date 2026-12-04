@@ -1,0 +1,146 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261204160311
+Username: WIN11\victim
+RunAs User: WIN11\victim
+Configuration Name: 
+Machine: WIN11 (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 2900
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is C:\Windows\Jigsaw\evidence-after\transcript.log
+PS C:\Users\victim> Get-Date -Format o
+2026-12-04T16:03:18.8326926+05:30
+PS C:\Users\victim> Get-Process jigsaw,drpbx,firefox -ErrorAction SilentlyContinue | Format-Table Id,Name,Path
+
+ Id Name  Path
+ -- ----  ----
+884 drpbx C:\Users\victim\AppData\Local\Drpbx\drpbx.exe
+
+
+PS C:\Users\victim> Get-ChildItem C:\Users\victim\AppData -Recurse -Filter EncryptedFileList.txt -ErrorAction SilentlyContinue
+
+
+    Directory: C:\Users\victim\AppData\Roaming\System32Work
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+-a----        04-12-2026     16:05         597698 EncryptedFileList.txt
+
+
+PS C:\Users\victim> Copy-Item C:\Users\victim\Desktop\* C:\Windows\Jigsaw\evidence-after\TestFiles-after\Desktop -Recurse -Force
+PS C:\Users\victim> Copy-Item C:\Windows\Temp\* C:\Windows\Jigsaw\evidence-after\TestFiles-after\Temp -Recurse -Force
+PS C:\Users\victim> cd .\Desktop\
+PS C:\Users\victim\Desktop> dir
+
+
+    Directory: C:\Users\victim\Desktop
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        04-12-2026     16:05                baseline_before_ransomware_encryption
+-a----        01-12-2026     12:34           3016 allsettings.json
+-a----        03-12-2026     18:36       30135217 baseline_before_ransomware_encryption.zip
+-a----        03-12-2026     17:23       11000000 big.txt
+-a----        01-12-2026     12:16           2657 Brave.lnk
+-a----        04-12-2026     16:05            416 commands.txt.fun
+-a----        20-11-2026     14:29            243 Config-off.ps1
+-a----        20-11-2026     14:28            242 Config-on.ps1
+-a----        04-12-2026     16:05             48 document.txt.fun
+-a----        04-12-2026     16:01         290304 jigsaw.exe
+-a----        03-12-2026     17:21             14 mylogs.log
+-a----        03-12-2026     17:20             36 upper.TXT
+
+
+PS C:\Users\victim\Desktop> (Get-FileHash document.txt).Hash
+Resolve-Path : Cannot find path 'C:\Users\victim\Desktop\document.txt' because it does not exist.
+At 
+C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Utility\Microsoft.PowerShell.Utility.psm1:110 
+char:36
++                 $pathsToProcess += Resolve-Path $Path | Foreach-Objec ...
++                                    ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\victim\Desktop\document.txt:String) [Resolve-Path], 
+ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.ResolvePathCommand
+Resolve-Path : Cannot find path 'C:\Users\victim\Desktop\document.txt' because it does not exist.
+At C:\WINDOWS\system32\WindowsPowerShell\v1.0\Modules\Microsoft.PowerShell.Utility\Microsoft.PowerShell.Utility.psm1:110 char:36
++                 $pathsToProcess += Resolve-Path $Path | Foreach-Objec ...
++                                    ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\victim\Desktop\document.txt:String) [Resolve-Path], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.ResolvePathCommand
+
+PS C:\Users\victim\Desktop> (Get-FileHash document.txt.fun).Hash
+6B1C0E89C721C4F1A53E4AFC4D4711E9F4B3CB9F3ED24032586ECC7585505E31
+PS C:\Users\victim\Desktop> dir
+
+
+    Directory: C:\Users\victim\Desktop
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        04-12-2026     16:05                baseline_before_ransomware_encryption
+-a----        01-12-2026     12:34           3016 allsettings.json
+-a----        03-12-2026     18:36       30135217 baseline_before_ransomware_encryption.zip
+-a----        03-12-2026     17:23       11000000 big.txt
+-a----        01-12-2026     12:16           2657 Brave.lnk
+-a----        04-12-2026     16:05            416 commands.txt.fun
+-a----        20-11-2026     14:29            243 Config-off.ps1
+-a----        20-11-2026     14:28            242 Config-on.ps1
+-a----        04-12-2026     16:05             48 document.txt.fun
+-a----        04-12-2026     16:01         290304 jigsaw.exe
+-a----        03-12-2026     17:21             14 mylogs.log
+-a----        03-12-2026     17:20             36 upper.TXT
+
+
+PS C:\Users\victim\Desktop> (Get-FileHash document.txt.fun).Hash
+6B1C0E89C721C4F1A53E4AFC4D4711E9F4B3CB9F3ED24032586ECC7585505E31
+PS C:\Users\victim\Desktop> (Get-FileHash upper.TXT).Hash
+6021FFF75D753E5491810E7E49AB6499FBE0F6ED7CD66925A802A6DDB02881C3
+PS C:\Users\victim\Desktop> (Get-FileHash mylogs.log).Hash
+FD37AF6E2E8C87D4718CF75C34658C9FA19E68BF449847E0FA78B8D01CC5FC89
+PS C:\Users\victim\Desktop> (Get-FileHash "C:\Windows\Temp\excluded.txt").Hash
+AFC71139234ACBD1833AE66FBAC2BFDD8936C2461004FE039A92C693374C0E8C
+PS C:\Users\victim\Desktop> (Get-FileHash big.txt).Hash
+3D54E6C1AA5D57CDCFC8800BE156E67F3F74AF9F7DC597F1E122C2F1EB864E46
+PS C:\Users\victim\Desktop> reg save HKLM\SYSTEM C:\Windows\Jigsaw\evidence-after\Registry\SYSTEM.hiv /y
+The operation completed successfully.
+PS C:\Users\victim\Desktop> reg save HKLM\SOFTWARE C:\Windows\Jigsaw\evidence-after\Registry\SOFTWARE.hiv /y
+The operation completed successfully.
+PS C:\Users\victim\Desktop> reg save HKLM\SAM C:\Windows\Jigsaw\evidence-after\Registry\SAM.hiv /y
+The operation completed successfully.
+PS C:\Users\victim\Desktop> reg save HKLM\SECURITY C:\Windows\Jigsaw\evidence-after\Registry\SECURITY.hiv /y
+The operation completed successfully.
+PS C:\Users\victim\Desktop> reg save HKCU C:\Windows\Jigsaw\evidence-after\Registry\NTUSER.hiv /y
+The operation completed successfully.
+PS C:\Users\victim\Desktop> Copy-Item C:\Users\victim\AppData\Roaming\System32Work C:\Windows\Jigsaw\evidence-after\artifacts\artifacts-System32Work -Recurse -Force
+PS C:\Users\victim\Desktop> Copy-Item C:\Users\victim\AppData\Roaming\Frfx C:\Windows\Jigsaw\evidence-after\artifacts\artifacts-Frfx -Recurse -Force
+PS C:\Users\victim\Desktop> Copy-Item C:\Users\victim\AppData\Local\Drpbx C:\Windows\Jigsaw\evidence-after\artifacts\artifacts-Drpbx -Recurse -Force
+PS C:\Users\victim\Desktop> Get-ChildItem "C:\" -Recurse -Force -File -ErrorAction SilentlyContinue |
+Select-Object FullName,Length,Attributes,CreationTime,LastWriteTime,LastAccessTime |
+Export-Csv "C:\Windows\Jigsaw\evidence-after\fs-full-metadata-after.csv" -NoTypeInformation
+PS C:\Users\victim\Desktop> Get-ChildItem "C:\Users","C:\ProgramData","C:\Windows\Temp","C:\Windows\System32\Tasks","C:\Windows\Prefetch","C:\Windows\System32","C:\Windows\SysWOW64","C:\Windows\Tasks","C:\Program Files","C:\Program Files (x86)" -Recurse -Force -File -ErrorAction SilentlyContinue |
+ForEach-Object {
+    [PSCustomObject]@{
+        FullName = $_.FullName
+        Length = $_.Length
+        SHA256 = (Get-FileHash $_.FullName -Algorithm SHA256 -ErrorAction SilentlyContinue).Hash
+    }
+} |
+Export-Csv "C:\Windows\Jigsaw\evidence-after\fs-hashed-after.csv" -NoTypeInformation
+PS C:\Users\victim\Desktop> TerminatingError(Resolve-Path): "The specified wildcard character pattern is not valid: [.exe"
+PS C:\Users\victim\Desktop> Stop-Transcript
+**********************
+Windows PowerShell transcript end
+End time: 20261204162831
+**********************
