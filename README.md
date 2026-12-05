@@ -5,7 +5,7 @@ Topic: A comprehensive writeup and report on Jigsaw Ransomware Forensic Investig
 ## Introduction to Jigsaw Ransomware
 
 Jigsaw is a form of encrypting ransomware which was created in 2016.  
-It was initially titled "BitcoinBlackmailer", but later came to be known as "Jigsaw" due to featuring an image of Billy the Puppet from the Saw film franchise.  
+It was initially titled "BitcoinBlackmailer", but later came to be known as "Jigsaw" due to featuring an images/image of Billy the Puppet from the Saw film franchise.  
 The ransomware encrypts computer files and gradually deletes them, demanding payment of a ransom to decrypt the files and halt the deletion. It was designed to be spread through malicious attachments in spam emails.  
 
 ---
@@ -278,7 +278,7 @@ PS C:\Users\victim\Desktop> (Get-FileHash big.txt).Hash
 PS C:\Users\victim\Desktop>
 ```
 
-![alt text](image.png)
+![alt text](images/images/images/image.png)
 
 | File                           | SHA-256 Hash                                                       |
 | ------------------------------ | ------------------------------------------------------------------ |
@@ -296,7 +296,7 @@ Once we have the test files ready, I will now proceed to collect the baseline. A
 
 First thing I did was turn off the real time protection of Windows Defender
 
-![alt text](image1.png)
+![alt text](images/image1.png)
 
 ### Export all currently running processes
 
@@ -359,7 +359,7 @@ PS C:\Users\victim\Desktop\baseline_before_ransomware_encryption> (Get-FileHash 
 D82D19C2A88A89557A7224F0BC063125231DC515045A44515619D4A8C78AD1DE
 ```
 
-![alt text](image3.png)
+![alt text](images/image3.png)
 
 | Registry Hive  | SHA-256 Hash                                                       |
 | -------------- | ------------------------------------------------------------------ |
@@ -418,7 +418,7 @@ Mode                 LastWriteTime         Length Name
 -a----        03-12-2026     17:48       17133568 SYSTEM.hiv
 ```
 
-![alt text](image4.png)
+![alt text](images/image4.png)
 
 | File                          | SHA-256 Hash                                                       |
 | ----------------------------- | ------------------------------------------------------------------ |
@@ -484,16 +484,16 @@ Transferred the Ransomware to the windows virtual machine.
 
 I observed in the properties of the Ransomware Binary:
 
-![alt text](image5.png)
+![alt text](images/image5.png)
 
 The ransomware's description read `firefox`
 
-![alt text](image6.png)
+![alt text](images/image6.png)
 
 Size: 283 KB
 Type: executable
 
-![alt text](image7.png)
+![alt text](images/image7.png)
 
 Product Name: firefox
 Original Filename: BitcoinBlackmailer.exe
@@ -503,7 +503,7 @@ Original Filename: BitcoinBlackmailer.exe
 I launched fakenet-ng with the command:
 `.\fakenet.exe -l C:\Windows\Jigsaw\evidence-after\fakenet\fakenet.log`
 
-![alt text](image8.png)
+![alt text](images/image8.png)
 
 This records all kinds of network connections that the ransomware tries to make.
 
@@ -511,7 +511,7 @@ I then launched the transcript, this records all the commands I put, for logging
 
 `Start-Transcript -Path C:\Windows\Jigsaw\evidence-after\transcript.log`
 
-![alt text](image9.png)
+![alt text](images/image9.png)
 
 Ransomware Launch Time was around:
 
@@ -526,16 +526,16 @@ I get Unknown Publisher warnings twice
 
 Once for jigsaw.exe
 
-![alt text](image10.png)
+![alt text](images/image10.png)
 
 The ransomware launches another process
 `\AppData\Local\Drpbx\drpbx.exe`
 
-![alt text](image11.png)
+![alt text](images/image11.png)
 
 Next, I get this message:
 
-![alt text](image12.png)
+![alt text](images/image12.png)
 
 To check if the ransomware is running, I run the following command
 
@@ -543,7 +543,7 @@ To check if the ransomware is running, I run the following command
 
 And I get a confirmed output
 
-![alt text](image13.png)
+![alt text](images/image13.png)
 
 the drpbx.exe process with pid=884 has launched.
 
@@ -551,7 +551,7 @@ the drpbx.exe process with pid=884 has launched.
 
 Billy the Puppet from the horror movie franchise Saw appears on the screen. Inside a window that I cannot minimize, only resize.
 
-![alt text](image14.png)
+![alt text](images/image14.png)
 
 ### Aquisition of Evidence
 
@@ -559,16 +559,16 @@ Immediately, I ran a ram dump using winpmem
 
 `.\winpmem.exe acquire --progress C:\Windows\Jigsaw\evidence-after\jigsaw-memory.mem`
 
-![alt text](image15.png)
+![alt text](images/image15.png)
 
-![alt text](image16.png)
+![alt text](images/image16.png)
 
 
 This ransomware makes a EncryptedFileList.txt after it encrypts all the files.
 
 `while (-not (Test-Path C:\Users\victim\AppData\Roaming\System32Work\EncryptedFileList.txt)) { Start-Sleep 5 }`
 
-![alt text](image17.png)
+![alt text](images/image17.png)
 
 The ransomware has now encrypted all the files
 
@@ -580,17 +580,17 @@ I then proceeded to collect the files that I created at the start
 - `C:\Windows\Temp\excluded.txt` 
 - `big.txt`
 
-![alt text](image18.png)
+![alt text](images/image18.png)
 
 I tried the take the hashes of all of these files
 
-![alt text](image19.png)
+![alt text](images/image19.png)
 
 document.txt was encrypted and it's extension was changed from document.txt to document.txt.fun
 
 I took the hashes of all the files above
 
-![alt text](image20.png)
+![alt text](images/image20.png)
 
 | File | Previous SHA-256 Hash | New SHA-256 Hash | Verdict |
 |---|---|---|---|
@@ -609,33 +609,33 @@ so only document.txt changed to document.txt.fun
 
 I saved all the registery
 
-![alt text](image21.png)
+![alt text](images/image21.png)
 
 Saved ransomware's own artifacts and files
 
-![alt text](image22.png)
+![alt text](images/image22.png)
 
 Took filesystem hashes
 
-![alt text](image23.png)
+![alt text](images/image23.png)
 
 Stopped fakenet and saved it's files
 
-![alt text](image24.png)
+![alt text](images/image24.png)
 
 Started uploadserver on my host machine
 
-![alt text](image25.png)
+![alt text](images/image25.png)
 
 Zipped the evidences and transferred to host
 
-![alt text](image26.png)
+![alt text](images/image26.png)
 
-![alt text](image27.png)
+![alt text](images/image27.png)
 
 Recived both files on my host system and verified their integrity
 
-![alt text](image28.png)
+![alt text](images/image28.png)
 
 ```
 PS C:\Windows\Jigsaw> Get-FileHash C:\Windows\Jigsaw\after-evidence.zip,C:\Windows\Jigsaw\evidence-after\jigsaw-memory.mem -Algorithm SHA256 | Select-Object Hash,Path
@@ -659,15 +659,15 @@ Both of them match, Integrity verified. I will later analyse these files.
 
 Clicking the `view encrypted files` button launches a window which displays the list of all the files encrypted by the ransomware
 
-![alt text](image29.png)
+![alt text](images/image29.png)
 
 Clicking on `I made a payment now give me back my files` gives a DNS error, the address it looks for is not reachable
 
-![alt text](image30.png)
+![alt text](images/image30.png)
 
 I looked up the request it made on fakenet
 
-![alt text](image31.png)
+![alt text](images/image31.png)
 
 it made a GET request to btc[.]blockr[.]io to an api /api/v1/coin/info
 
@@ -675,20 +675,20 @@ The domain does not exist now, since jigsaw is from 2016
 
 The malware encrypted files in .fun extension
 
-![alt text](image32.png)
+![alt text](images/image32.png)
 
 In the task manager the process appears as firefox
 
-![alt text](image33.png)
+![alt text](images/image33.png)
 
 I clicked on end task, It gave me a message box with a warning
 
-![alt text](image34.png)
+![alt text](images/image34.png)
 
 Once I clicked OK, the task ended
 
-![alt text](image35.png)
+![alt text](images/image35.png)
 
 But the files remained encrypted, there is no direct way to decrypt them
 
-![alt text](image36.png)
+![alt text](images/image36.png)
