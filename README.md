@@ -278,7 +278,7 @@ PS C:\Users\victim\Desktop> (Get-FileHash big.txt).Hash
 PS C:\Users\victim\Desktop>
 ```
 
-![alt text](images/images/images/image.png)
+![alt text](images/image1.png)
 
 | File                           | SHA-256 Hash                                                       |
 | ------------------------------ | ------------------------------------------------------------------ |
@@ -296,7 +296,7 @@ Once we have the test files ready, I will now proceed to collect the baseline. A
 
 First thing I did was turn off the real time protection of Windows Defender
 
-![alt text](images/image1.png)
+![alt text](images/image2.png)
 
 ### Export all currently running processes
 
