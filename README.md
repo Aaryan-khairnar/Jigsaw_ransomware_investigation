@@ -1096,6 +1096,16 @@ All times are from the VM clock (IST, `+05:30`) unless noted.
 | Possible Run key value name | `OoIsAwwF23cICQoLDA0ODe==Run` |
 | Ransom note phrases | "I want to play a game", "You are about to make a very bad decision" |
 
+
+On Virustotal 64/71 Vendors flagged it as malicious.  
+Popular threat label: trojan.jigsaw/msil.  
+
+https://www.virustotal.com/gui/file/3ae96f73d805e1d3995253db4d910300d8442ea603737a1428b613061e7f61e7
+
+![Virustotal search result of BitcoinBlackmailer](image37.png)
+*Figure 34: Virustotal search result of BitcoinBlackmailer.exe*
+
+
 ---
 
 ## 10. Analysis of evidences
