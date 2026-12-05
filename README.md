@@ -1102,7 +1102,7 @@ Popular threat label: trojan.jigsaw/msil.
 
 https://www.virustotal.com/gui/file/3ae96f73d805e1d3995253db4d910300d8442ea603737a1428b613061e7f61e7
 
-![Virustotal search result of BitcoinBlackmailer](image37.png)
+![Virustotal search result of BitcoinBlackmailer](images/image37.png)
 *Figure 34: Virustotal search result of BitcoinBlackmailer.exe*
 
 
