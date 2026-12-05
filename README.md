@@ -42,7 +42,7 @@ A comprehensive writeup and report on the forensic investigation of the Jigsaw r
 7. [Behavioural Observations](#7-behavioural-observations)
 8. [Timeline of Events](#8-timeline-of-events)
 9. [Findings, MITRE ATT&CK Mapping and IOCs](#9-findings-mitre-attck-mapping-and-iocs)
-10. [Limitations and Next Steps](#10-analysis-of-evidences)
+10. [Analysis of Evidence](#10-analysis-of-evidence)
 11. [Conclusion](#11-conclusion)
 
 ---
@@ -1108,27 +1108,109 @@ https://www.virustotal.com/gui/file/3ae96f73d805e1d3995253db4d910300d8442ea60373
 
 ---
 
-## 10. Analysis of evidences
+## 10. Analysis of evidence
 
-**Planned analysis of the collected evidence**
+**Analysis of the collected evidence**
 
-1. **Memory (`jigsaw-memory.mem`) with Volatility 3:** process tree, command lines, network connections, injected / suspicious regions and handles for PID 884.
+### 10.1 Network
 
-   ```bash
-   vol -f jigsaw-memory.mem windows.pstree
-   vol -f jigsaw-memory.mem windows.cmdline
-   vol -f jigsaw-memory.mem windows.netscan
-   vol -f jigsaw-memory.mem windows.malfind
-   vol -f jigsaw-memory.mem windows.filescan
-   ```
+Analysing the network logs that fakenet provided, the only network request the ransomware made was to `btc.blockr.io`
+It requested to an API path `/api/v1/coin/info/` which does not exist.
 
-2. **Registry:** compare `NTUSER.hiv` and `SOFTWARE.hiv` before and after (Registry Explorer, RegRipper or `regipy`) and confirm the `Run` key value that points to `drpbx.exe` or `firefox.exe`.
-3. **Filesystem diff:** compare `fs-hashed-before.csv` and `fs-hashed-after.csv` to get the full list of new, modified and deleted files, then count how many files `EncryptedFileList.txt` contains.
-4. **Network:** open the FakeNet-NG `.pcap` in Wireshark and check `http_*.txt` for the exact request.
-5. **Ransomware artefacts:** inspect the contents of `System32Work`, `Frfx` and `Drpbx` from the artefacts folder (does `Address.txt` hold the wallet address? is `firefox.exe` a copy of the sample?).
-6. **Decompile with dnSpy / ILSpy:** confirm the extension list, size limit, excluded folders, how the key is generated or stored, and how persistence is set up.
-7. **Extra behaviour tests:** reboot the VM to check persistence, kill the process with `taskkill /F` to see whether the warning is bypassed, and let the timer run past an hour to observe the deletion mechanism.
-8. **Recovery:** test whether the files can be decrypted using key material recovered from the binary or memory, and check [No More Ransom](https://www.nomoreransom.org/) for an existing decryptor.
+### 10.2 Analysis and Decryption of .fun file
+
+The encrypted `.fun` file was examined using `file`, `xxd` and `stat`.
+
+`file` identified the file as generic binary data rather than a recognized file format.
+```bash
+(05/12 10:42) >_ file document.txt.fun 
+document.txt.fun: data
+```
+
+The hexadecimal dump showed apparently random binary contents, with no immediately recognizable file header.
+```bash
+(05/12 10:42) >_ xxd document.txt.fun 
+00000000: e796 8e04 a6c5 b893 b7bf e1c1 1e8b 5344  ..............SD
+00000010: aee8 4858 0539 a65d 64df 1064 9d6a c2eb  ..HX.9.]d..d.j..
+00000020: 76f1 68ea 6fa5 f56d bb49 66f4 b720 69c3  v.h.o..m.If.. i.
+```
+
+The file size was 48 bytesm suggesting a block cipher consisting of three 16-byte blocks.
+```bash
+(05/12 10:42) >_ stat document.txt.fun 
+  File: document.txt.fun
+  Size: 48        	Blocks: 8          IO Block: 4096   regular file
+Device: 0,56	Inode: 4460558     Links: 1
+```
+
+The file encryption is most likely AES, we can conclude from our static analysis
+```bash
+(05/12 10:46) >_ strings jigsaw.exe | grep -i -E 'Aes|Rijndael|CryptoStream|CreateEncryptor|CipherMode|PaddingMode'
+AesCryptoServiceProvider
+CryptoStream
+CryptoStreamMode
+CreateEncryptor
+```
+
+The 16-byte block structure observed in the encrypted file is also consistent with AES encryption.
+
+During static analysis, the extracted strings revealed a Base64-encoded value:
+`OoIsAwwF23cICQoLDA0ODe==`
+
+Decoding this value produced a 16-byte (128-bit) value, suggesting that it could be an AES-128 encryption key.
+```bash
+(05/12 10:46) >_ python3 -c 'import base64; x=base64.b64decode("OoIsAwwF23cICQoLDA0ODe=="); print("Bytes:", x); print("Length:", len(x))'
+Bytes: b':\x82,\x03\x0c\x05\xdbw\x08\t\n\x0b\x0c\r\x0e\r'
+Length: 16
+```
+
+I used python to test if the decoded base64 string is truly the AES key.
+```bash
+(.venv) (05/12 10:59) >_ python3 -c 'import base64; from Crypto.Cipher import AES; from Crypto.Util.Padding import unpad; print(unpad(AES.new(base64.b64decode("OoIsAwwF23cICQoLDA0ODe=="), AES.MODE_CBC, bytes([0,1,0,3,5,3,0,1,0,0,2,0,6,7,6,0])).decrypt(open("document.txt.fun","rb").read()),16).decode("utf-16"))'
+
+Test document
+```
+
+`document.txt.fun` has been decrypted.  
+The key is decoded base64 string `OoIsAwwF23cICQoLDA0ODe==`  
+
+I wrote a python script: [`decryptfun.py`](decryptfun.py)
+
+```bash
+(.venv) (05/12 11:03) >_ python decryptfun.py
+
+Decrypt Jigsaw .fun files using the hardcoded AES key and IV.
+The decrypted content is written to a new file with the same name and path but without the .fun extension.
+
+Usage:
+    python3 decryptfun.py file1.fun file2.fun ...
+
+Example:
+    python3 decryptfun.py commands.txt.fun
+
+Dependency:
+    Install the required cryptographic library:
+    python3 -m pip install cryptography
+```
+
+The file decrypted successfully and the hash matched with the original
+
+```bash
+(.venv) (05/12 11:04) >_ python decryptfun.py after-evidence/TestFiles-after/Desktop/document.txt.fun 
+[+] document.txt.fun -> document.txt  1833C99BC48B404B3EFF83898F3AA9DC1744E0244E68AAA5E62058BF115F8B82
+
+(.venv) (05/12 11:06) >_ sha256sum document.txt
+1833c99bc48b404b3eff83898f3aa9dc1744e0244e68aaa5e62058bf115f8b82  document.txt
+
+(.venv) (05/12 11:06) >_ cat document.txt
+Test document
+```
+
+![Hash matched](images/image38.png)
+*Figure 34: Hash matched with the original document.txt*
+
+## 10.3 
+
 
 ---
 

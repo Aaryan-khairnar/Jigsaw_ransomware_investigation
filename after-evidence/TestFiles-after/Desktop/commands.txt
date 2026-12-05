@@ -1,0 +1,11 @@
+Disable Everything:
+
+PS C:\Users\victim> Set-NetFirewallProfile -Profile Domain,Private,Public -Enabled False
+PS C:\Users\victim> Set-MpPreference -DisableRealtimeMonitoring $true
+
+Enable Everything:
+
+PS C:\Users\victim> Set-NetFirewallProfile -Profile Domain,Private,Public -Enabled True
+PS C:\Users\victim> Set-MpPreference -DisableRealtimeMonitoring $false
+
+Make sure to run as Administrator
