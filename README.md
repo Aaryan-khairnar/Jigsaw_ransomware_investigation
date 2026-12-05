@@ -84,16 +84,42 @@ The goal of this project is to answer a few simple questions the way a forensic 
 6. Wait for encryption to finish, then collect processes, files, registry hives, ransomware artefacts and filesystem metadata again.
 7. Hash everything, move it to the host and verify the hashes match, so the chain of custody is intact.
 
-```mermaid
-flowchart LR
-    A[Static analysis] --> B[Create test files]
-    B --> C[Baseline collection]
-    C --> D[Start FakeNet + transcript]
-    D --> E[Detonate sample]
-    E --> F[RAM dump]
-    F --> G[Post-encryption collection]
-    G --> H[Hash, zip, transfer, verify]
-    H --> I[Offline analysis]
+```
+┌──────────────────────────┐
+│     Static analysis      │
+└────────────┬─────────────┘
+             ▼
+┌───────────────────────────┐
+│    Create test files      │
+└────────────┬──────────────┘
+             ▼
+┌───────────────────────────┐
+│   Baseline collection     │
+└────────────┬──────────────┘
+             ▼
+┌───────────────────────────┐
+│ Start FakeNet + transcript│
+└────────────┬──────────────┘
+             ▼
+┌───────────────────────────┐
+│      Detonate sample      │
+└────────────┬──────────────┘
+             ▼
+┌───────────────────────────┐
+│        RAM dump           │
+└────────────┬──────────────┘
+             ▼
+┌───────────────────────────┐
+│ Post-encryption collection│
+└────────────┬──────────────┘
+             ▼
+┌─────────────────────────────┐
+│ Hash, zip, transfer, verify │
+└────────────┬────────────────┘
+             ▼
+┌───────────────────────────┐
+│      Offline analysis     │
+└───────────────────────────┘
 ```
 
 ---
