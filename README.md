@@ -484,16 +484,16 @@ Transferred the Ransomware to the windows virtual machine.
 
 I observed in the properties of the Ransomware Binary:
 
-![alt text](images/image5.png)
+<img src="images/image5.png" width="40%">
 
 The ransomware's description read `firefox`
 
-![alt text](images/image6.png)
+<img src="images/image6.png" width="50%">
 
 Size: 283 KB
 Type: executable
 
-![alt text](images/image7.png)
+<img src="images/image7.png" width="50%">
 
 Product Name: firefox
 Original Filename: BitcoinBlackmailer.exe
