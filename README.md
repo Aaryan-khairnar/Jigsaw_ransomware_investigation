@@ -367,7 +367,6 @@ The investigated sample is a 32-bit Windows PE executable compiled as a .NET app
 | `Address.txt`, `vanityAddresses`, `12Xspzstah37626slkwKhsKSHA` | Bitcoin address handling. See the note below |
 | `Congratulations. Your software has been registered. Confirmation code 994759` | A decoy "software registered" message, most likely to look harmless when it starts |
 
-> **Note on the Bitcoin address:** the string `12Xspzstah37626slkwKhsKSHA` is not what the ransom window actually showed. The window displayed a different address (`13VEVaJUMdJyQ7tPfBaVNKj2dS9ahU1z`). The static string contains a lowercase `l`, which is not a valid Base58 character, so it is most likely a default / placeholder value in the text box. The real address presumably comes from `vanityAddresses` or `Address.txt` (to be confirmed in the decompiler).
 
 Additional behaviours seen in the strings:
 
