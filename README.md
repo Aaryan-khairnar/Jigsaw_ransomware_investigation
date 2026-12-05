@@ -1209,7 +1209,24 @@ Test document
 ![Hash matched](images/image38.png)
 *Figure 34: Hash matched with the original document.txt*
 
-## 10.3 
+### 10.3 Analysis of filesystem metadata
+
+I made a python script to record filesystem metadata differences [`fsdiff.py`](fsdiff.py)
+
+```bash
+python3 fsdiff.py baseline_before_ransomware_encryption/fs-full-metadata-before.csv after-evidence/fs-full-metadata-after.csv full-meta > fsdiff_metadata.txt
+```
+and
+```bash
+python3 fsdiff.py baseline_before_ransomware_encryption/fs-full-metadata-before.csv after-evidence/fs-full-metadata-after.csv  > fsdiff_hashed.txt
+```
+
+The results are stored in the Repository: [`fsdiff_hashed.txt`](fsdiff_hashed.txt) & [`fsdiff_metadata.txt`](fsdiff_metadata.txt)
+
+Conclusions: 
+
+### 10.4 Analysis of Registery
+
 
 
 ---
