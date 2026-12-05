@@ -42,7 +42,7 @@ A comprehensive writeup and report on the forensic investigation of the Jigsaw r
 7. [Behavioural Observations](#7-behavioural-observations)
 8. [Timeline of Events](#8-timeline-of-events)
 9. [Findings, MITRE ATT&CK Mapping and IOCs](#9-findings-mitre-attck-mapping-and-iocs)
-10. [Limitations and Next Steps](#10-limitations-and-next-steps)
+10. [Limitations and Next Steps](#10-analysis-of-evidences)
 11. [Conclusion](#11-conclusion)
 
 ---
@@ -151,7 +151,7 @@ Extracting UTF-16LE strings (`-el`), which is how .NET and most Windows binaries
 ```
 
 <details>
-<summary>Click to expand the full strings output</summary>
+<summary>Strings output</summary>
 
 ```
 {{ file = {0}, ext = {1} }}
@@ -287,7 +287,7 @@ Next I grep the full strings output (ASCII, `-a`) for names related to file oper
 ```
 
 <details>
-<summary>Click to expand the grep output</summary>
+<summary>Grep output</summary>
 
 ```
 EncryptionFileExtension
